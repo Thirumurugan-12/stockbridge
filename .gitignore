@@ -29,3 +29,5 @@ DESIGN.md
 .impeccable/
 demo/voiceover-script*.json
 frontend/public/designs.html
+demo/*.pdf
+submission-text.md
