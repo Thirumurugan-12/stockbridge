@@ -1,0 +1,31 @@
+node_modules/
+.venv/
+dist/
+__pycache__/
+*.db
+*.db-wal
+*.db-shm
+.env
+.impeccable/questions/
+.impeccable/mocks/
+.impeccable/review/
+.impeccable/shots/
+.impeccable/reference/
+.impeccable/config.local.json
+
+# videos: keep only the final demo
+demo/*.mp4
+!demo/stockbridge-demo.mp4
+*.log
+.DS_Store
+.claude/
+hook.cache.json
+
+# internal notes, not published
+competitors.md
+plan.md
+PRODUCT.md
+DESIGN.md
+.impeccable/
+demo/voiceover-script*.json
+frontend/public/designs.html

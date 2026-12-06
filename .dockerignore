@@ -1,0 +1,10 @@
+**/node_modules
+**/.venv
+**/dist
+**/*.db*
+.impeccable
+**/__pycache__
+.env
+demo
+scripts/record_demo.mjs
+competitors.md
