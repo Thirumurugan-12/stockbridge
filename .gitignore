@@ -16,6 +16,10 @@ __pycache__/
 # videos: keep only the final demo
 demo/*.mp4
 !demo/stockbridge-demo.mp4
+!demo/stockbridge-noisy-tanglish-demo.mp4
+# eval: keep scripts, results json and samples; regenerate clips locally
+eval/clips/
+eval/results/**/*.wav
 *.log
 .DS_Store
 .claude/

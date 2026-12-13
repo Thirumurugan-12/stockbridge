@@ -123,3 +123,12 @@ def test_brief_template_facts(monkeypatch):
     assert out["source"] == "template"
     assert {r["id"] for r in out["facts"]["to_prepare"]} >= {"REQ-0406", "REQ-0410", "REQ-0411"}
     assert out["text"]["en"]
+
+
+def test_new_draft_retries_when_id_taken_by_a_concurrent_draft(monkeypatch):
+    first = domain.new_draft()["id"]
+    ids = iter([first, first])  # another device grabbed this id between check and insert
+    real = domain._next_id
+    monkeypatch.setattr(domain, "_next_id", lambda: next(ids, None) or real())
+    second = domain.new_draft()["id"]
+    assert second != first and domain.get_request(second)["status"] == "draft"

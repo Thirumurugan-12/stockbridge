@@ -1,0 +1,305 @@
+{
+ "_note": "Each case is one spoken turn from the pharmacist. expect = final draft lines {item_code: [quantity, issue_unit]}. kind: tamil | tanglish | correction | english | unit_check. unit_check cases must NOT be silently converted: the line must keep the spoken unit (left unclear) and Gemini must ask. heldout cases were written after the prompt fix and were never used to tune it.",
+ "cases": [
+  {
+   "id": "T1",
+   "kind": "tamil",
+   "voice": "Kore",
+   "text": "பாராசிட்டமால் மாத்திரை நாற்பது அட்டை வேணும்.",
+   "expect": {
+    "PCM-500": [
+     40,
+     "strip"
+    ]
+   }
+  },
+  {
+   "id": "T2",
+   "kind": "tamil",
+   "voice": "Charon",
+   "text": "கையுறை மீடியம் ஆறு பெட்டி அனுப்புங்க.",
+   "expect": {
+    "GLV-M": [
+     6,
+     "pack"
+    ]
+   }
+  },
+  {
+   "id": "T3",
+   "kind": "tamil",
+   "voice": "Aoede",
+   "text": "இரும்புச்சத்து மாத்திரை முப்பது அட்டை, பஞ்சு ரோல் அஞ்சு பெட்டி.",
+   "expect": {
+    "IFA-100": [
+     30,
+     "strip"
+    ],
+    "CTN-500": [
+     5,
+     "pack"
+    ]
+   }
+  },
+  {
+   "id": "M1",
+   "kind": "tanglish",
+   "voice": "Puck",
+   "text": "Paracetamol நாற்பது strips, ORS இருநூறு sachets வேணும்.",
+   "expect": {
+    "PCM-500": [
+     40,
+     "strip"
+    ],
+    "ORS-218": [
+     200,
+     "sachet"
+    ]
+   }
+  },
+  {
+   "id": "M2",
+   "kind": "tanglish",
+   "voice": "Kore",
+   "text": "Amoxicillin இருபது strips, அப்புறம் cotton roll அஞ்சு packs போடுங்க.",
+   "expect": {
+    "AMX-250": [
+     20,
+     "strip"
+    ],
+    "CTN-500": [
+     5,
+     "pack"
+    ]
+   }
+  },
+  {
+   "id": "M3",
+   "kind": "tanglish",
+   "voice": "Charon",
+   "text": "Gloves medium size ஆறு box, syringe five ml பத்து packs.",
+   "expect": {
+    "GLV-M": [
+     6,
+     "pack"
+    ],
+    "SYR-05": [
+     10,
+     "pack"
+    ]
+   }
+  },
+  {
+   "id": "M4",
+   "kind": "tanglish",
+   "voice": "Aoede",
+   "text": "Betadine bottle மூணு வேணும், stock கம்மியா இருக்கு.",
+   "expect": {
+    "POV-500": [
+     3,
+     "bottle"
+    ]
+   }
+  },
+  {
+   "id": "C1",
+   "kind": "correction",
+   "voice": "Puck",
+   "text": "Paracetamol நாற்பது strips… இல்ல இல்ல, அம்பது strips.",
+   "expect": {
+    "PCM-500": [
+     50,
+     "strip"
+    ]
+   }
+  },
+  {
+   "id": "C2",
+   "kind": "correction",
+   "voice": "Kore",
+   "text": "Dressing pack பன்னிரண்டு… sorry, எட்டு packs மட்டும் போதும்.",
+   "expect": {
+    "DRS-1010": [
+     8,
+     "pack"
+    ]
+   }
+  },
+  {
+   "id": "C3",
+   "kind": "correction",
+   "voice": "Charon",
+   "text": "ORS நூறு sachets, wait wait, நூத்தம்பது sachets.",
+   "expect": {
+    "ORS-218": [
+     150,
+     "sachet"
+    ]
+   }
+  },
+  {
+   "id": "C4",
+   "kind": "correction",
+   "voice": "Aoede",
+   "text": "Bandage நாலு packs, இல்ல, bandage வேண்டாம், cotton roll நாலு packs.",
+   "expect": {
+    "CTN-500": [
+     4,
+     "pack"
+    ]
+   }
+  },
+  {
+   "id": "C5",
+   "kind": "correction",
+   "voice": "Puck",
+   "text": "Amoxicillin முப்பது strips, correction, இருபது strips தான்.",
+   "expect": {
+    "AMX-250": [
+     20,
+     "strip"
+    ]
+   }
+  },
+  {
+   "id": "U1",
+   "kind": "unit_check",
+   "voice": "Kore",
+   "text": "Dressing pack பன்னிரண்டு pieces வேணும்.",
+   "expect": {
+    "DRS-1010": [
+     12,
+     "piece"
+    ]
+   }
+  },
+  {
+   "id": "U2",
+   "kind": "unit_check",
+   "voice": "Charon",
+   "text": "Syringe five ml ஐநூறு pieces அனுப்புங்க.",
+   "expect": {
+    "SYR-05": [
+     500,
+     "piece"
+    ]
+   }
+  },
+  {
+   "id": "E1",
+   "kind": "english",
+   "voice": "Puck",
+   "text": "We need forty strips of paracetamol and two hundred ORS sachets.",
+   "lang": "en-IN",
+   "expect": {
+    "PCM-500": [
+     40,
+     "strip"
+    ],
+    "ORS-218": [
+     200,
+     "sachet"
+    ]
+   }
+  },
+  {
+   "id": "E2",
+   "kind": "english",
+   "voice": "Aoede",
+   "text": "Povidone iodine, three bottles please, and two packs of roller bandage.",
+   "lang": "en-IN",
+   "expect": {
+    "POV-500": [
+     3,
+     "bottle"
+    ],
+    "BND-075": [
+     2,
+     "pack"
+    ]
+   }
+  },
+  {
+   "id": "H1",
+   "kind": "correction",
+   "heldout": true,
+   "voice": "Aoede",
+   "text": "Iron tablets அம்பது strips… no no, நாற்பது strips, அப்புறம் gloves ரெண்டு box.",
+   "expect": {
+    "IFA-100": [
+     40,
+     "strip"
+    ],
+    "GLV-M": [
+     2,
+     "pack"
+    ]
+   }
+  },
+  {
+   "id": "H2",
+   "kind": "tanglish",
+   "heldout": true,
+   "voice": "Puck",
+   "text": "Cotton roll மூணு packs, bandage ரெண்டு packs, அவ்வளவுதான்.",
+   "expect": {
+    "CTN-500": [
+     3,
+     "pack"
+    ],
+    "BND-075": [
+     2,
+     "pack"
+    ]
+   }
+  },
+  {
+   "id": "H3",
+   "kind": "correction",
+   "heldout": true,
+   "voice": "Charon",
+   "text": "ORS sachets அம்பது, sorry, எழுபத்தஞ்சு sachets.",
+   "expect": {
+    "ORS-218": [
+     75,
+     "sachet"
+    ]
+   }
+  },
+  {
+   "id": "H4",
+   "kind": "correction",
+   "heldout": true,
+   "voice": "Kore",
+   "text": "Syringe five ml நாலு packs, wait, அதுக்கு பதிலா gloves நாலு box.",
+   "expect": {
+    "GLV-M": [
+     4,
+     "pack"
+    ]
+   }
+  }
+ ],
+ "conditions": [
+  {
+   "id": "clean",
+   "noise": null,
+   "snr_db": null
+  },
+  {
+   "id": "clinic-10dB",
+   "noise": "clinic",
+   "snr_db": 10
+  },
+  {
+   "id": "clinic-5dB",
+   "noise": "clinic",
+   "snr_db": 5
+  },
+  {
+   "id": "warehouse-5dB",
+   "noise": "warehouse",
+   "snr_db": 5
+  }
+ ]
+}

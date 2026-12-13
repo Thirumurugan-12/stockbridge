@@ -1,0 +1,29 @@
+{
+ "measured_per_turn": {
+  "mic_open_s": 13.3,
+  "gemini_speech_s": 5.0,
+  "clips": 80
+ },
+ "stockbridge_inr_per_request": {
+  "typical": 1.98,
+  "conservative": 4.26
+ },
+ "manual_repeat_trip_inr": 1878,
+ "trip_parts_inr": {
+  "vehicle": 600,
+  "pharmacist_time": 1278
+ },
+ "one_trip_pays_for_requests": {
+  "typical": 948,
+  "conservative": 441
+ },
+ "expected_saving_per_indent_inr": 188,
+ "district_month": {
+  "indents": 80,
+  "repeat_trips_manual": 16.0,
+  "trips_avoided": 8.0,
+  "saving_inr": 15027,
+  "stockbridge_cost_inr_conservative": 341,
+  "pharmacist_hours_returned": 40.0
+ }
+}

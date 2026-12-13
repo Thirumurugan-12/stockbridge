@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import json
 import re
+import sqlite3
 import unicodedata
 from datetime import datetime, timedelta, timezone
 from typing import Any
@@ -208,11 +209,19 @@ def _next_id() -> str:
 
 
 def new_draft(actor: str = "S. Kavitha") -> dict:
-    rid = _next_id()
-    db.connect().execute(
-        "INSERT INTO requests (id, phc_id, phc_name, warehouse, status, version, created_at) VALUES (?,?,?,?, 'draft', 0, ?)",
-        (rid, PHC["id"], PHC["name"], PHC["warehouse"], now()),
-    )
+    # Two devices can start a draft at the same moment: retry on a taken id instead of failing.
+    for _ in range(20):
+        rid = _next_id()
+        try:
+            db.connect().execute(
+                "INSERT INTO requests (id, phc_id, phc_name, warehouse, status, version, created_at) VALUES (?,?,?,?, 'draft', 0, ?)",
+                (rid, PHC["id"], PHC["name"], PHC["warehouse"], now()),
+            )
+            break
+        except sqlite3.IntegrityError:
+            continue
+    else:
+        raise RuleError("Could not create a new request; try again.")
     log(rid, actor, "drafted")
     return get_request(rid)
 

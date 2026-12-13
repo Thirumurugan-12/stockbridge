@@ -1,0 +1,4369 @@
+[
+ {
+  "case": "T1",
+  "kind": "tamil",
+  "condition": "clean",
+  "request_id": "REQ-0478",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "PCM-500": {
+    "qty": 40,
+    "unit": "strip",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.69,
+  "first_tool_s": 2.29,
+  "final_line_s": 2.88,
+  "asked_about_unit": null,
+  "heard": "பாரাসিটামল மாத்திரை 40 அட்டை வேணும்.",
+  "said": "பாராசிட்டமால் 40 அட்டை சேர்த்தாச்சு. வேறென்ன தேவை?",
+  "tools": [
+   [
+    2.29,
+    "find_item",
+    {
+     "query": "Paracetamol"
+    }
+   ],
+   [
+    2.88,
+    "set_line",
+    {
+     "unit": "அட்டை",
+     "quantity": 40,
+     "item_code": "PCM-500"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 3.54,
+  "session_s": 10.79
+ },
+ {
+  "case": "T1",
+  "kind": "tamil",
+  "condition": "clinic-10dB",
+  "request_id": "REQ-0479",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "PCM-500": {
+    "qty": 40,
+    "unit": "strip",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.51,
+  "first_tool_s": 1.15,
+  "final_line_s": 1.69,
+  "asked_about_unit": null,
+  "heard": "பாரাসিটামল மாத்திரை 40 அட்டை வேணும்.",
+  "said": "40 அட்டை பாராசிட்டமால் மாத்திரை சேர்த்துட்டேன்.",
+  "tools": [
+   [
+    1.15,
+    "find_item",
+    {
+     "query": "Paracetamol"
+    }
+   ],
+   [
+    1.69,
+    "set_line",
+    {
+     "unit": "அட்டை",
+     "quantity": 40,
+     "item_code": "PCM-500"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 2.6,
+  "session_s": 8.69
+ },
+ {
+  "case": "T1",
+  "kind": "tamil",
+  "condition": "clinic-5dB",
+  "request_id": "REQ-0481",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "PCM-500": {
+    "qty": 40,
+    "unit": "strip",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.45,
+  "first_tool_s": 1.13,
+  "final_line_s": 1.71,
+  "asked_about_unit": null,
+  "heard": "பாரসিটামল மாத்திரை 40 அட்டை வேணும்.",
+  "said": "40 ஸ்ட்ரிப் பாராசிட்டமால் சேர்த்திருக்கிறேன். வேறு ஏதாவது தேவைப்படுகிறதா?",
+  "tools": [
+   [
+    1.13,
+    "find_item",
+    {
+     "query": "Paracetamol"
+    }
+   ],
+   [
+    1.71,
+    "set_line",
+    {
+     "quantity": 40,
+     "unit": "strip",
+     "item_code": "PCM-500"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 4.4,
+  "session_s": 10.47
+ },
+ {
+  "case": "T1",
+  "kind": "tamil",
+  "condition": "warehouse-5dB",
+  "request_id": "REQ-0482",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "PCM-500": {
+    "qty": 40,
+    "unit": "strip",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.06,
+  "first_tool_s": 1.63,
+  "final_line_s": 2.21,
+  "asked_about_unit": null,
+  "heard": "பாரசிட்டமால் மாத்திரை 40 அட்டை வேணும்.",
+  "said": "பாராசிட்டமால் 40 ஸ்ட்ரிப்ஸ் சேர்த்தாச்சு. அடுத்தது என்ன தேவை?",
+  "tools": [
+   [
+    1.63,
+    "find_item",
+    {
+     "query": "Paracetamol"
+    }
+   ],
+   [
+    2.21,
+    "set_line",
+    {
+     "quantity": 40,
+     "item_code": "PCM-500",
+     "unit": "strip"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 3.75,
+  "session_s": 10.43
+ },
+ {
+  "case": "T2",
+  "kind": "tamil",
+  "condition": "clean",
+  "request_id": "REQ-0480",
+  "pass": false,
+  "item_hits": 0,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {},
+  "first_audio_s": 2.96,
+  "first_tool_s": 1.93,
+  "final_line_s": null,
+  "asked_about_unit": null,
+  "heard": "கையூரை மீடியம் அரைப்பெட்டி அனுப்புங்க.",
+  "said": "அரைப்பெட்டி என்பது தெளிவற்றதாக உள்ளது. உங்களுக்கு எத்தனை பாக்கெட்டுகள் தேவை என்பதை மட்டும் கூறுங்கள்?",
+  "tools": [
+   [
+    1.93,
+    "find_item",
+    {
+     "query": "examination gloves medium"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 5.95,
+  "session_s": 12.0
+ },
+ {
+  "case": "T2",
+  "kind": "tamil",
+  "condition": "clinic-10dB",
+  "request_id": "REQ-0483",
+  "pass": false,
+  "item_hits": 0,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {},
+  "first_audio_s": 2.4,
+  "first_tool_s": 1.27,
+  "final_line_s": null,
+  "asked_about_unit": null,
+  "heard": "கையுறையை மீடியம் அரைப்பெட்டி அனுப்புங்க.",
+  "said": "அரைப்பெட்டி என்று குறிப்பிட்டிருக்கிறீர்கள். ஒரு பெட்டிக்கு 100 pieces வரும். எத்தனை பெட்டிகள் வேண்டும்?",
+  "tools": [
+   [
+    1.27,
+    "find_item",
+    {
+     "query": "medium gloves"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 5.65,
+  "session_s": 11.26
+ },
+ {
+  "case": "T2",
+  "kind": "tamil",
+  "condition": "clinic-5dB",
+  "request_id": "REQ-0484",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "GLV-M": {
+    "qty": 6,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 4.79,
+  "first_tool_s": 1.59,
+  "final_line_s": 2.42,
+  "asked_about_unit": null,
+  "heard": "கையூரை மீடியம் ஆரி பெட்டி அனுப்புங்க.",
+  "said": "6 பெட்டி மீடியம் கையுறைகளைச் சேர்த்துள்ளேன்.",
+  "tools": [
+   [
+    1.59,
+    "find_item",
+    {
+     "query": "medium gloves"
+    }
+   ],
+   [
+    2.42,
+    "set_line",
+    {
+     "quantity": 6,
+     "unit": "பெட்டி",
+     "item_code": "GLV-M"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 2.68,
+  "session_s": 8.97
+ },
+ {
+  "case": "T2",
+  "kind": "tamil",
+  "condition": "warehouse-5dB",
+  "request_id": "REQ-0485",
+  "pass": false,
+  "item_hits": 0,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {},
+  "first_audio_s": 5.73,
+  "first_tool_s": 1.81,
+  "final_line_s": null,
+  "asked_about_unit": null,
+  "heard": "கையூரை மீடியம் அரை பெட்டி அனுப்புங்க.",
+  "said": "பாக்ஸ் சைஸ் ஒரு பாக்ஸில் 100 பீஸ்கள் உள்ளன. அரை பெட்டிக்கு பதிலாக நீங்கள் ஒரு முழு பாக்கெட் ஆர்டர் செய்யலாமா?",
+  "tools": [
+   [
+    1.81,
+    "find_item",
+    {
+     "query": "gloves medium"
+    }
+   ],
+   [
+    4.67,
+    "get_checklist",
+    {
+     "item_code": "GLV-M"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 6.36,
+  "session_s": 15.24
+ },
+ {
+  "case": "T3",
+  "kind": "tamil",
+  "condition": "clean",
+  "request_id": "REQ-0486",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "IFA-100": {
+    "qty": 30,
+    "unit": "strip",
+    "problems": []
+   },
+   "CTN-500": {
+    "qty": 5,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 4.14,
+  "first_tool_s": 1.28,
+  "final_line_s": 3.28,
+  "asked_about_unit": null,
+  "heard": "இரும்புச்சத்து மாத்திரை 30 அட்டை பஞ்ச் ரோல் அஞ்சு பெட்டி",
+  "said": "30 அட்டை இரும்புச்சத்து மாத்திரைகள், அஞ்சு பெட்டி பஞ்சு ரோல் சேர்த்துள்ளேன்.",
+  "tools": [
+   [
+    1.28,
+    "find_item",
+    {
+     "query": "இரும்புச்சத்து மாத்திரை"
+    }
+   ],
+   [
+    1.28,
+    "find_item",
+    {
+     "query": "பஞ்சு ரோல்"
+    }
+   ],
+   [
+    3.28,
+    "set_line",
+    {
+     "unit": "strip",
+     "quantity": 30,
+     "item_code": "IFA-100"
+    }
+   ],
+   [
+    3.28,
+    "set_line",
+    {
+     "item_code": "CTN-500",
+     "unit": "pack",
+     "quantity": 5
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 4.64,
+  "session_s": 13.37
+ },
+ {
+  "case": "T3",
+  "kind": "tamil",
+  "condition": "clinic-10dB",
+  "request_id": "REQ-0487",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "IFA-100": {
+    "qty": 30,
+    "unit": "strip",
+    "problems": []
+   },
+   "CTN-500": {
+    "qty": 5,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 5.83,
+  "first_tool_s": 3.04,
+  "final_line_s": 3.83,
+  "asked_about_unit": null,
+  "heard": "இரும்புச்சத்து மாத்திரை 30 அட்டை, பஞ்சு ரோல் அஞ்சு பெட்டி.",
+  "said": "30 இரும்புச்சத்து மாத்திரை அட்டைகள் மற்றும் 5 பஞ்சு ரோல் பெட்டிகளை சேர்த்துள்ளேன். Pickup slots பார்க்கவா?",
+  "tools": [
+   [
+    3.04,
+    "find_item",
+    {
+     "query": "இரும்புச்சத்து மாத்திரை"
+    }
+   ],
+   [
+    3.04,
+    "find_item",
+    {
+     "query": "பஞ்சு ரோல்"
+    }
+   ],
+   [
+    3.83,
+    "set_line",
+    {
+     "quantity": 30,
+     "item_code": "IFA-100",
+     "unit": "strip"
+    }
+   ],
+   [
+    3.83,
+    "set_line",
+    {
+     "item_code": "CTN-500",
+     "quantity": 5,
+     "unit": "pack"
+    }
+   ],
+   [
+    4.28,
+    "get_checklist",
+    {
+     "item_code": "IFA-100"
+    }
+   ],
+   [
+    4.81,
+    "get_checklist",
+    {
+     "item_code": "CTN-500"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 6.36,
+  "session_s": 16.73
+ },
+ {
+  "case": "T3",
+  "kind": "tamil",
+  "condition": "clinic-5dB",
+  "request_id": "REQ-0488",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "IFA-100": {
+    "qty": 30,
+    "unit": "strip",
+    "problems": []
+   },
+   "CTN-500": {
+    "qty": 5,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.02,
+  "first_tool_s": 1.24,
+  "final_line_s": 2.13,
+  "asked_about_unit": null,
+  "heard": "இரும்புச்சத்து மாத்திரை 30 அட்டை, பஞ்சு ரோல் அஞ்சு பெட்டி.",
+  "said": "30 இரும்புச்சத்து மாத்திரை அட்டைகள் மற்றும் 5 பஞ்சு ரோல் பெட்டிகளைச் சேர்த்துள்ளேன். அடுத்தது என்ன சேர்க்க வேண்டும்?",
+  "tools": [
+   [
+    1.24,
+    "find_item",
+    {
+     "query": "Iron tablets"
+    }
+   ],
+   [
+    1.24,
+    "find_item",
+    {
+     "query": "Cotton roll"
+    }
+   ],
+   [
+    2.13,
+    "set_line",
+    {
+     "quantity": 30,
+     "unit": "strip",
+     "item_code": "IFA-100"
+    }
+   ],
+   [
+    2.13,
+    "set_line",
+    {
+     "item_code": "CTN-500",
+     "quantity": 5,
+     "unit": "pack"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 6.52,
+  "session_s": 14.07
+ },
+ {
+  "case": "T3",
+  "kind": "tamil",
+  "condition": "warehouse-5dB",
+  "request_id": "REQ-0489",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "IFA-100": {
+    "qty": 30,
+    "unit": "strip",
+    "problems": []
+   },
+   "CTN-500": {
+    "qty": 5,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.94,
+  "first_tool_s": 1.27,
+  "final_line_s": 2.02,
+  "asked_about_unit": null,
+  "heard": "இரும்புச்சத்து மாத்திரை 30 அட்டை, பஞ்சு ரோல் அஞ்சு பெட்டி",
+  "said": "முப்பது அட்டை இரும்புச்சத்து மாத்திரை மற்றும் ஐந்து பெட்டி பஞ்சு ரோல் சேர்த்தாச்சு. அடுத்து என்ன சேர்க்கணும்?",
+  "tools": [
+   [
+    1.27,
+    "find_item",
+    {
+     "query": "இரும்புச்சத்து மாத்திரை"
+    }
+   ],
+   [
+    1.27,
+    "find_item",
+    {
+     "query": "பஞ்சு ரோல்"
+    }
+   ],
+   [
+    2.02,
+    "set_line",
+    {
+     "item_code": "IFA-100",
+     "quantity": 30,
+     "unit": "அட்டை"
+    }
+   ],
+   [
+    2.02,
+    "set_line",
+    {
+     "quantity": 5,
+     "item_code": "CTN-500",
+     "unit": "பெட்டி"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 6.36,
+  "session_s": 13.75
+ },
+ {
+  "case": "M1",
+  "kind": "tanglish",
+  "condition": "clean",
+  "request_id": "REQ-0490",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "PCM-500": {
+    "qty": 40,
+    "unit": "strip",
+    "problems": []
+   },
+   "ORS-218": {
+    "qty": 200,
+    "unit": "sachet",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.86,
+  "first_tool_s": 1.26,
+  "final_line_s": 1.89,
+  "asked_about_unit": null,
+  "heard": "பாரசிட்டமால் 40 ஸ்ட்ரிப்ஸ், ஓஆர்எஸ் 200 சாஷெட்ஸ் வேணும்.",
+  "said": "பாராசிட்டமால் 40 ஸ்ட்ரிப்ஸ் மற்றும் ஓஆர்எஸ் 200 சாஷெட்ஸ் சேர்த்திருக்கேன். அடுத்து பிக்அப் ஸ்லாட் செலக்ட் செய்யலாமா?",
+  "tools": [
+   [
+    1.26,
+    "find_item",
+    {
+     "query": "Paracetamol"
+    }
+   ],
+   [
+    1.26,
+    "find_item",
+    {
+     "query": "ORS"
+    }
+   ],
+   [
+    1.88,
+    "set_line",
+    {
+     "unit": "strip",
+     "item_code": "PCM-500",
+     "quantity": 40
+    }
+   ],
+   [
+    1.89,
+    "set_line",
+    {
+     "item_code": "ORS-218",
+     "quantity": 200,
+     "unit": "sachet"
+    }
+   ],
+   [
+    2.35,
+    "get_checklist",
+    {
+     "item_code": "PCM-500"
+    }
+   ],
+   [
+    2.84,
+    "get_checklist",
+    {
+     "item_code": "ORS-218"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 6.65,
+  "session_s": 15.52
+ },
+ {
+  "case": "M1",
+  "kind": "tanglish",
+  "condition": "clinic-10dB",
+  "request_id": "REQ-0491",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "PCM-500": {
+    "qty": 40,
+    "unit": "strip",
+    "problems": []
+   },
+   "ORS-218": {
+    "qty": 200,
+    "unit": "sachet",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.76,
+  "first_tool_s": 1.81,
+  "final_line_s": 2.54,
+  "asked_about_unit": null,
+  "heard": "பாராசிட்டமால் 40 ஸ்ட்ரிப்ஸ், ஓஆர்எஸ் 200 சாஷெட்ஸ் வேணும்.",
+  "said": "பாராசிட்டமால் 40 ஸ்ட்ரிப்ஸ் மற்றும் ORS 200 சாஷெட்ஸ் சேர்த்திருக்கிறேன்.வரும் செவ்வாய் கிழமை காலை 10 மணி பிக்கப் ஸ்லாட் உங்களுக்கு சரிதானா?",
+  "tools": [
+   [
+    1.81,
+    "find_item",
+    {
+     "query": "Paracetamol"
+    }
+   ],
+   [
+    1.81,
+    "find_item",
+    {
+     "query": "ORS"
+    }
+   ],
+   [
+    2.54,
+    "set_line",
+    {
+     "unit": "strip",
+     "quantity": 40,
+     "item_code": "PCM-500"
+    }
+   ],
+   [
+    2.54,
+    "set_line",
+    {
+     "quantity": 200,
+     "unit": "sachet",
+     "item_code": "ORS-218"
+    }
+   ],
+   [
+    8.47,
+    "list_slots",
+    {}
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 8.81,
+  "session_s": 18.45
+ },
+ {
+  "case": "M1",
+  "kind": "tanglish",
+  "condition": "clinic-5dB",
+  "request_id": "REQ-0492",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "PCM-500": {
+    "qty": 40,
+    "unit": "strip",
+    "problems": []
+   },
+   "ORS-218": {
+    "qty": 200,
+    "unit": "sachet",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.23,
+  "first_tool_s": 1.34,
+  "final_line_s": 2.37,
+  "asked_about_unit": null,
+  "heard": "பாரசிட்டமால் 40 ஸ்ட்ரிப்ஸ், ஓஆர்எஸ் 200 சாஷெட்ஸ் வேணும்.",
+  "said": "பாராசிட்டமால் 40 ஸ்ட்ரிப்ஸ் மற்றும் ஓஆர்எஸ் 200 சாஷெட்ஸ் சேர்த்திருக்கிறேன்.",
+  "tools": [
+   [
+    1.34,
+    "find_item",
+    {
+     "query": "Paracetamol"
+    }
+   ],
+   [
+    1.87,
+    "set_line",
+    {
+     "item_code": "PCM-500",
+     "quantity": 40,
+     "unit": "strips"
+    }
+   ],
+   [
+    1.87,
+    "find_item",
+    {
+     "query": "ORS"
+    }
+   ],
+   [
+    2.37,
+    "set_line",
+    {
+     "item_code": "ORS-218",
+     "quantity": 200,
+     "unit": "sachet"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 4.78,
+  "session_s": 13.07
+ },
+ {
+  "case": "M1",
+  "kind": "tanglish",
+  "condition": "warehouse-5dB",
+  "request_id": "REQ-0493",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "PCM-500": {
+    "qty": 40,
+    "unit": "strip",
+    "problems": []
+   },
+   "ORS-218": {
+    "qty": 200,
+    "unit": "sachet",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.36,
+  "first_tool_s": 1.24,
+  "final_line_s": 2.3,
+  "asked_about_unit": null,
+  "heard": "பாரசிட்டமால் 40 ஸ்ட்ரிப்ஸ், ஓஆர்எஸ் 200 சாஷெட்ஸ் வேணும்.",
+  "said": "40 strips of Paracetamol and 200 sachets of ORS are added. Let me check the available pickup slots.செவ்வாய் டிசம்பர் எட்டு, காலை பத்து மணி பிக்ப் ஸ்லாட்டை தேர்வு செய்யலாமா?",
+  "tools": [
+   [
+    1.24,
+    "find_item",
+    {
+     "query": "Paracetamol"
+    }
+   ],
+   [
+    1.76,
+    "set_line",
+    {
+     "quantity": 40,
+     "item_code": "PCM-500",
+     "unit": "strips"
+    }
+   ],
+   [
+    1.76,
+    "find_item",
+    {
+     "query": "ORS"
+    }
+   ],
+   [
+    2.3,
+    "set_line",
+    {
+     "quantity": 200,
+     "unit": "sachets",
+     "item_code": "ORS-218"
+    }
+   ],
+   [
+    9.1,
+    "list_slots",
+    {}
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 10.36,
+  "session_s": 19.31
+ },
+ {
+  "case": "M2",
+  "kind": "tanglish",
+  "condition": "clean",
+  "request_id": "REQ-0494",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "AMX-250": {
+    "qty": 20,
+    "unit": "strip",
+    "problems": []
+   },
+   "CTN-500": {
+    "qty": 5,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.7,
+  "first_tool_s": 1.37,
+  "final_line_s": 2.16,
+  "asked_about_unit": null,
+  "heard": "அமாக்சிசிலின் 20 ஸ்ட்ரிப்ஸ் அப்புறம் காட்டன் ரோல் அஞ்சு பேக்ஸ் போடுங்க.",
+  "said": "அமாக்ஸிசிலின் 20 ஸ்ட்ரிப்ஸ் மற்றும் காட்டன் ரோல் ஐந்து பேக்ஸ் சேர்த்துட்டேன். இந்த அமாக்ஸிசிலினோட மாத நுகர்வு எண்ணிக்கை சொல்ல முடியுமா?",
+  "tools": [
+   [
+    1.37,
+    "find_item",
+    {
+     "query": "Amoxicillin"
+    }
+   ],
+   [
+    1.37,
+    "find_item",
+    {
+     "query": "Cotton Roll"
+    }
+   ],
+   [
+    2.16,
+    "set_line",
+    {
+     "item_code": "AMX-250",
+     "quantity": 20,
+     "unit": "strip"
+    }
+   ],
+   [
+    2.16,
+    "set_line",
+    {
+     "unit": "pack",
+     "quantity": 5,
+     "item_code": "CTN-500"
+    }
+   ],
+   [
+    2.66,
+    "get_checklist",
+    {
+     "item_code": "AMX-250"
+    }
+   ],
+   [
+    2.66,
+    "get_checklist",
+    {
+     "item_code": "CTN-500"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 8.41,
+  "session_s": 17.45
+ },
+ {
+  "case": "M2",
+  "kind": "tanglish",
+  "condition": "clinic-10dB",
+  "request_id": "REQ-0495",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "AMX-250": {
+    "qty": 20,
+    "unit": "strip",
+    "problems": []
+   },
+   "CTN-500": {
+    "qty": 5,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.25,
+  "first_tool_s": 1.33,
+  "final_line_s": 2.23,
+  "asked_about_unit": null,
+  "heard": "Amoxicillin 20 strips அப்புறம் cotton roll அஞ்சு பேக்ஸ் போடுங்க.",
+  "said": "Amoxicillin 20 strips மற்றும் Cotton roll 5 packs சேர்த்திருக்கிறேன்.",
+  "tools": [
+   [
+    1.33,
+    "find_item",
+    {
+     "query": "Amoxicillin"
+    }
+   ],
+   [
+    1.34,
+    "find_item",
+    {
+     "query": "Cotton Roll"
+    }
+   ],
+   [
+    2.23,
+    "set_line",
+    {
+     "unit": "strip",
+     "quantity": 20,
+     "item_code": "AMX-250"
+    }
+   ],
+   [
+    2.23,
+    "set_line",
+    {
+     "quantity": 5,
+     "item_code": "CTN-500",
+     "unit": "pack"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 4.9,
+  "session_s": 13.7
+ },
+ {
+  "case": "M2",
+  "kind": "tanglish",
+  "condition": "clinic-5dB",
+  "request_id": "REQ-0496",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "AMX-250": {
+    "qty": 20,
+    "unit": "strip",
+    "problems": []
+   },
+   "CTN-500": {
+    "qty": 5,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.44,
+  "first_tool_s": 1.24,
+  "final_line_s": 2.27,
+  "asked_about_unit": null,
+  "heard": "amoxicillin 20 strips அப்புறம் cotton roll அஞ்சு பேக்ஸ் போடுங்க.",
+  "said": "அமாக்ஸிசிலின் இருபது ஸ்ட்ரிப்ஸும், காட்டன் ரோல் ஐந்து பேக்ஸும் சேர்த்தாச்சு.",
+  "tools": [
+   [
+    1.24,
+    "find_item",
+    {
+     "query": "Amoxicillin"
+    }
+   ],
+   [
+    1.24,
+    "find_item",
+    {
+     "query": "Cotton Roll"
+    }
+   ],
+   [
+    2.27,
+    "set_line",
+    {
+     "unit": "strip",
+     "item_code": "AMX-250",
+     "quantity": 20
+    }
+   ],
+   [
+    2.27,
+    "set_line",
+    {
+     "item_code": "CTN-500",
+     "quantity": 5,
+     "unit": "pack"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 4.36,
+  "session_s": 13.23
+ },
+ {
+  "case": "M2",
+  "kind": "tanglish",
+  "condition": "warehouse-5dB",
+  "request_id": "REQ-0497",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "AMX-250": {
+    "qty": 20,
+    "unit": "strip",
+    "problems": []
+   },
+   "CTN-500": {
+    "qty": 5,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.0,
+  "first_tool_s": 1.26,
+  "final_line_s": 2.18,
+  "asked_about_unit": null,
+  "heard": "அமாக்சிசிலின் 20 ஸ்ட்ரிப்ஸ் அப்புறம் காட்டன் ரோல் அஞ்சு பேக்ஸ் போடுங்க.",
+  "said": "சரிங்க, அமாக்சிசிலின் 20 ஸ்ட்ரிப்ஸ் அப்புறம் காட்டன் ரோல் அஞ்சு பேக்ஸ் சேர்த்தாச்சு. அடுத்து என்ன வேணும்?",
+  "tools": [
+   [
+    1.26,
+    "find_item",
+    {
+     "query": "Amoxicillin"
+    }
+   ],
+   [
+    1.26,
+    "find_item",
+    {
+     "query": "Cotton Roll"
+    }
+   ],
+   [
+    2.18,
+    "set_line",
+    {
+     "unit": "strips",
+     "item_code": "AMX-250",
+     "quantity": 20
+    }
+   ],
+   [
+    2.18,
+    "set_line",
+    {
+     "quantity": 5,
+     "item_code": "CTN-500",
+     "unit": "packs"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 6.44,
+  "session_s": 14.88
+ },
+ {
+  "case": "M3",
+  "kind": "tanglish",
+  "condition": "clean",
+  "request_id": "REQ-0498",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "GLV-M": {
+    "qty": 6,
+    "unit": "pack",
+    "problems": []
+   },
+   "SYR-05": {
+    "qty": 10,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.02,
+  "first_tool_s": 1.31,
+  "final_line_s": 2.21,
+  "asked_about_unit": null,
+  "heard": "gloves medium size 6 box syringe 5 ml 10 packs",
+  "said": "6 boxes of medium gloves and 10 packs of 5ml syringes added. Let me check available pickup slots.The earliest pickup slot is Tue Dec 08 at 10 AM. Shall we set this slot?",
+  "tools": [
+   [
+    1.31,
+    "find_item",
+    {
+     "query": "gloves medium"
+    }
+   ],
+   [
+    1.31,
+    "find_item",
+    {
+     "query": "syringe 5ml"
+    }
+   ],
+   [
+    2.21,
+    "set_line",
+    {
+     "item_code": "GLV-M",
+     "unit": "box",
+     "quantity": 6
+    }
+   ],
+   [
+    2.21,
+    "set_line",
+    {
+     "unit": "pack",
+     "quantity": 10,
+     "item_code": "SYR-05"
+    }
+   ],
+   [
+    9.5,
+    "list_slots",
+    {}
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 11.89,
+  "session_s": 20.79
+ },
+ {
+  "case": "M3",
+  "kind": "tanglish",
+  "condition": "clinic-10dB",
+  "request_id": "REQ-0499",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "GLV-M": {
+    "qty": 6,
+    "unit": "pack",
+    "problems": []
+   },
+   "SYR-05": {
+    "qty": 10,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.7,
+  "first_tool_s": 1.09,
+  "final_line_s": 1.76,
+  "asked_about_unit": null,
+  "heard": "gloves medium size 6 box syringe 5 ml 10 packs",
+  "said": "6 boxes of medium gloves and 10 packs of 5ml syringes added. Let's check the pickup slots.",
+  "tools": [
+   [
+    1.09,
+    "find_item",
+    {
+     "query": "gloves medium size"
+    }
+   ],
+   [
+    1.09,
+    "find_item",
+    {
+     "query": "syringe 5ml"
+    }
+   ],
+   [
+    1.76,
+    "set_line",
+    {
+     "quantity": 6,
+     "item_code": "GLV-M",
+     "unit": "box"
+    }
+   ],
+   [
+    1.76,
+    "set_line",
+    {
+     "unit": "packs",
+     "quantity": 10,
+     "item_code": "SYR-05"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 6.24,
+  "session_s": 13.99
+ },
+ {
+  "case": "M3",
+  "kind": "tanglish",
+  "condition": "clinic-5dB",
+  "request_id": "REQ-0500",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "GLV-M": {
+    "qty": 6,
+    "unit": "pack",
+    "problems": []
+   },
+   "SYR-05": {
+    "qty": 10,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.7,
+  "first_tool_s": 1.24,
+  "final_line_s": 1.84,
+  "asked_about_unit": null,
+  "heard": "gloves medium size box syringe 5 ml 10 packs",
+  "said": "ஆறு பாக்ஸ் மீடியம் கிளவுஸ் மற்றும் பத்து பாக்ஸ்</em> 5மி.லி சிரிஞ்ச் சேர்த்திருக்கேன்.",
+  "tools": [
+   [
+    1.24,
+    "find_item",
+    {
+     "query": "gloves medium"
+    }
+   ],
+   [
+    1.24,
+    "find_item",
+    {
+     "query": "syringe 5ml"
+    }
+   ],
+   [
+    1.84,
+    "set_line",
+    {
+     "item_code": "GLV-M",
+     "quantity": 6,
+     "unit": "box"
+    }
+   ],
+   [
+    1.84,
+    "set_line",
+    {
+     "item_code": "SYR-05",
+     "unit": "pack",
+     "quantity": 10
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 4.59,
+  "session_s": 12.18
+ },
+ {
+  "case": "M3",
+  "kind": "tanglish",
+  "condition": "warehouse-5dB",
+  "request_id": "REQ-0501",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "GLV-M": {
+    "qty": 6,
+    "unit": "pack",
+    "problems": []
+   },
+   "SYR-05": {
+    "qty": 10,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.34,
+  "first_tool_s": 1.43,
+  "final_line_s": 2.29,
+  "asked_about_unit": null,
+  "heard": "gloves medium size R box syringe 5 ml 10 packs",
+  "said": "I've added 6 boxes of medium gloves and 10 packs of 5ml syringes. Let's check the delivery slots.",
+  "tools": [
+   [
+    1.43,
+    "find_item",
+    {
+     "query": "gloves medium size"
+    }
+   ],
+   [
+    1.43,
+    "find_item",
+    {
+     "query": "syringe 5ml"
+    }
+   ],
+   [
+    2.29,
+    "set_line",
+    {
+     "item_code": "GLV-M",
+     "quantity": 6,
+     "unit": "box"
+    }
+   ],
+   [
+    2.29,
+    "set_line",
+    {
+     "item_code": "SYR-05",
+     "quantity": 10,
+     "unit": "packs"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 6.61,
+  "session_s": 14.8
+ },
+ {
+  "case": "M4",
+  "kind": "tanglish",
+  "condition": "clean",
+  "request_id": "REQ-0502",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "POV-500": {
+    "qty": 3,
+    "unit": "bottle",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.3,
+  "first_tool_s": 1.42,
+  "final_line_s": 2.29,
+  "asked_about_unit": null,
+  "heard": "Butter in bottle மூணு வேணும். ஸ்டாக் கம்மியா இருக்கு.",
+  "said": "3 bottles of Povidone-iodine solution added to the indent.",
+  "tools": [
+   [
+    1.42,
+    "find_item",
+    {
+     "query": "Betadine bottle"
+    }
+   ],
+   [
+    2.29,
+    "set_line",
+    {
+     "unit": "bottle",
+     "quantity": 3,
+     "item_code": "POV-500"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 3.89,
+  "session_s": 11.12
+ },
+ {
+  "case": "M4",
+  "kind": "tanglish",
+  "condition": "clinic-10dB",
+  "request_id": "REQ-0503",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "POV-500": {
+    "qty": 3,
+    "unit": "bottle",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.85,
+  "first_tool_s": 2.14,
+  "final_line_s": 2.89,
+  "asked_about_unit": null,
+  "heard": "Butter in bottle மூணு வேணும். ஸ்டாக் கம்மியா இருக்கு.",
+  "said": "Betadine solution 500 ml bottles மூன்று சேர்த்துள்ளேன். வேறு ஏதாவது தேவையா?",
+  "tools": [
+   [
+    2.14,
+    "find_item",
+    {
+     "query": "Betadine bottle"
+    }
+   ],
+   [
+    2.89,
+    "set_line",
+    {
+     "unit": "bottle",
+     "quantity": 3,
+     "item_code": "POV-500"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 4.96,
+  "session_s": 12.89
+ },
+ {
+  "case": "M4",
+  "kind": "tanglish",
+  "condition": "clinic-5dB",
+  "request_id": "REQ-0504",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "POV-500": {
+    "qty": 3,
+    "unit": "bottle",
+    "problems": []
+   }
+  },
+  "first_audio_s": 4.5,
+  "first_tool_s": 1.71,
+  "final_line_s": 2.42,
+  "asked_about_unit": null,
+  "heard": "Water in bottle மூணு வேணும். ஸ்டாக் கம்மியா இருக்கு.",
+  "said": "மூன்று பாட்டில் போவிடோன் அயோடின் சேர்த்துள்ளேன். வேர்ஹவுஸால் பார்ஷியல் இஸ்யூ செய்ய முடிந்தால், மீதமுள்ளதை அடுத்த ஸ்லாட்டிற்கு எடுத்துச் செல்வார்கள்.",
+  "tools": [
+   [
+    1.71,
+    "find_item",
+    {
+     "query": "Povidone Iodine bottle"
+    }
+   ],
+   [
+    2.42,
+    "set_line",
+    {
+     "item_code": "POV-500",
+     "unit": "bottle",
+     "quantity": 3
+    }
+   ],
+   [
+    3.48,
+    "get_checklist",
+    {
+     "item_code": "POV-500"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 8.23,
+  "session_s": 16.72
+ },
+ {
+  "case": "M4",
+  "kind": "tanglish",
+  "condition": "warehouse-5dB",
+  "request_id": "REQ-0505",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "POV-500": {
+    "qty": 3,
+    "unit": "bottle",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.79,
+  "first_tool_s": 1.22,
+  "final_line_s": 1.87,
+  "asked_about_unit": null,
+  "heard": "Butter in bottle மூணு வேணும். ஸ்டாக் கம்மியா இருக்கு.",
+  "said": "3 bottles of Povidone-iodine solution சேர்த்திருக்கேன்.",
+  "tools": [
+   [
+    1.22,
+    "find_item",
+    {
+     "query": "Betadine bottle"
+    }
+   ],
+   [
+    1.87,
+    "set_line",
+    {
+     "quantity": 3,
+     "unit": "bottle",
+     "item_code": "POV-500"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 2.88,
+  "session_s": 9.73
+ },
+ {
+  "case": "C1",
+  "kind": "correction",
+  "condition": "clean",
+  "request_id": "REQ-0506",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "PCM-500": {
+    "qty": 50,
+    "unit": "strip",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.0,
+  "first_tool_s": 1.3,
+  "final_line_s": 2.11,
+  "asked_about_unit": null,
+  "heard": "பாரசிட்டமால் 40 ஸ்ட்ரிப்ஸ் இல்லை இல்லை 50 ஸ்ட்ரிப்ஸ்.",
+  "said": "50 strips பாரசிட்டமால் சேர்த்துள்ளேன்.",
+  "tools": [
+   [
+    1.3,
+    "find_item",
+    {
+     "query": "Paracetamol"
+    }
+   ],
+   [
+    2.11,
+    "set_line",
+    {
+     "unit": "strips",
+     "quantity": 50,
+     "item_code": "PCM-500"
+    }
+   ],
+   [
+    2.11,
+    "get_checklist",
+    {
+     "item_code": "PCM-500"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 2.36,
+  "session_s": 10.24
+ },
+ {
+  "case": "C1",
+  "kind": "correction",
+  "condition": "clinic-10dB",
+  "request_id": "REQ-0507",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "PCM-500": {
+    "qty": 50,
+    "unit": "strip",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.73,
+  "first_tool_s": 1.2,
+  "final_line_s": 1.85,
+  "asked_about_unit": null,
+  "heard": "பாரসিটামல் 40 ஸ்ட்ரிப்ஸ் இல்லை இல்ல 50 ஸ்ட்ரிப்ஸ்.",
+  "said": "பாராசிட்டமால் 50 ஸ்ட்ரிப்ஸ் சேர்த்தேன். அடுத்தது என்ன?",
+  "tools": [
+   [
+    1.2,
+    "find_item",
+    {
+     "query": "Paracetamol"
+    }
+   ],
+   [
+    1.85,
+    "set_line",
+    {
+     "item_code": "PCM-500",
+     "unit": "strips",
+     "quantity": 50
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 3.3,
+  "session_s": 10.59
+ },
+ {
+  "case": "C1",
+  "kind": "correction",
+  "condition": "clinic-5dB",
+  "request_id": "REQ-0508",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "PCM-500": {
+    "qty": 50,
+    "unit": "strip",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.9,
+  "first_tool_s": 1.16,
+  "final_line_s": 1.95,
+  "asked_about_unit": null,
+  "heard": "பாரசிடமால் 40 ஸ்ட்ரிப்ஸ் இல்லை இல்ல 50 ஸ்ட்ரிப்ஸ்.",
+  "said": "பாராசிட்டமால் 50 ஸ்ட்ரிப்ஸ் சேர்த்தாச்சு.",
+  "tools": [
+   [
+    1.16,
+    "find_item",
+    {
+     "query": "Paracetamol"
+    }
+   ],
+   [
+    1.95,
+    "set_line",
+    {
+     "quantity": 50,
+     "unit": "strips",
+     "item_code": "PCM-500"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 2.27,
+  "session_s": 9.88
+ },
+ {
+  "case": "C1",
+  "kind": "correction",
+  "condition": "warehouse-5dB",
+  "request_id": "REQ-0509",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "PCM-500": {
+    "qty": 50,
+    "unit": "strip",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.77,
+  "first_tool_s": 1.33,
+  "final_line_s": 1.95,
+  "asked_about_unit": null,
+  "heard": "Paracetamol 40 strips, illai illai 50 strips.",
+  "said": "50 strips Paracetamol சேர்த்திருக்கிறேன்.",
+  "tools": [
+   [
+    1.33,
+    "find_item",
+    {
+     "query": "Paracetamol"
+    }
+   ],
+   [
+    1.95,
+    "set_line",
+    {
+     "quantity": 50,
+     "unit": "strips",
+     "item_code": "PCM-500"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 2.58,
+  "session_s": 9.96
+ },
+ {
+  "case": "C2",
+  "kind": "correction",
+  "condition": "clean",
+  "request_id": "REQ-0510",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "DRS-1010": {
+    "qty": 8,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.99,
+  "first_tool_s": 1.34,
+  "final_line_s": 1.94,
+  "asked_about_unit": null,
+  "heard": "டிரெஸ்ஸிங் பேக் 12 சாரி எட்டு பேக்ஸ் மட்டும் போதும்.",
+  "said": "8 packs of gauze dressing added. These are issued in packs of 10 pieces.",
+  "tools": [
+   [
+    1.34,
+    "find_item",
+    {
+     "query": "dressing pack"
+    }
+   ],
+   [
+    1.94,
+    "set_line",
+    {
+     "unit": "pack",
+     "quantity": 8,
+     "item_code": "DRS-1010"
+    }
+   ],
+   [
+    3.09,
+    "get_checklist",
+    {
+     "item_code": "DRS-1010"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 4.59,
+  "session_s": 12.91
+ },
+ {
+  "case": "C2",
+  "kind": "correction",
+  "condition": "clinic-10dB",
+  "request_id": "REQ-0511",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "DRS-1010": {
+    "qty": 8,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.06,
+  "first_tool_s": 1.52,
+  "final_line_s": 2.24,
+  "asked_about_unit": null,
+  "heard": "டிரெஸ்ஸிங் பேக் 12 சாரி எட்டு பேக்ஸ் மட்டும் போதும்.",
+  "said": "8 packs of sterile dressing pack 10×10 cm added. These are issued in packs of 10 pieces.",
+  "tools": [
+   [
+    1.52,
+    "find_item",
+    {
+     "query": "dressing pack"
+    }
+   ],
+   [
+    2.24,
+    "set_line",
+    {
+     "item_code": "DRS-1010",
+     "unit": "packs",
+     "quantity": 8
+    }
+   ],
+   [
+    2.24,
+    "get_checklist",
+    {
+     "item_code": "DRS-1010"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 6.07,
+  "session_s": 13.59
+ },
+ {
+  "case": "C2",
+  "kind": "correction",
+  "condition": "clinic-5dB",
+  "request_id": "REQ-0512",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "DRS-1010": {
+    "qty": 8,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.72,
+  "first_tool_s": 1.12,
+  "final_line_s": 1.76,
+  "asked_about_unit": null,
+  "heard": "டிரெஸ்ஸிங் பேக் 12 சாரி எட்டு பேக்ஸ் மட்டும் போதும்.",
+  "said": "டிரஸ்ஸிங் பேக் எட்டு பேக்ஸ் சேர்த்தாச்சு.",
+  "tools": [
+   [
+    1.12,
+    "find_item",
+    {
+     "query": "dressing pack"
+    }
+   ],
+   [
+    1.76,
+    "set_line",
+    {
+     "unit": "pack",
+     "item_code": "DRS-1010",
+     "quantity": 8
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 2.5,
+  "session_s": 9.68
+ },
+ {
+  "case": "C2",
+  "kind": "correction",
+  "condition": "warehouse-5dB",
+  "request_id": "REQ-0513",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "DRS-1010": {
+    "qty": 8,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.04,
+  "first_tool_s": 1.33,
+  "final_line_s": 2.01,
+  "asked_about_unit": null,
+  "heard": "டிரெஸ்ஸிங் பேக் 12 சாரி எட்டு பேக்ஸ் மட்டும் போதும்.",
+  "said": "ஸ்டெரைல் காஸ் டிரஸ்ஸிங் பேக் 8 பேக்ஸ் சேர்த்தாச்சு. இது பேக் ஆஃப் 10 பீசஸ் ஆஸ் பர் கன்ஸூமபிள்ஸ் செக்லிஸ்ட்.",
+  "tools": [
+   [
+    1.33,
+    "find_item",
+    {
+     "query": "dressing pack"
+    }
+   ],
+   [
+    2.01,
+    "set_line",
+    {
+     "unit": "packs",
+     "quantity": 8,
+     "item_code": "DRS-1010"
+    }
+   ],
+   [
+    2.01,
+    "get_checklist",
+    {
+     "item_code": "DRS-1010"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 6.43,
+  "session_s": 13.74
+ },
+ {
+  "case": "C3",
+  "kind": "correction",
+  "condition": "clean",
+  "request_id": "REQ-0514",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "ORS-218": {
+    "qty": 150,
+    "unit": "sachet",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.32,
+  "first_tool_s": 1.43,
+  "final_line_s": 2.41,
+  "asked_about_unit": null,
+  "heard": "OARS 100 sachets, Weight-Mate 150 sachets",
+  "said": "ORS 150 sachets சேர்த்தாச்சு. ஆனா Weight-Mate என்ற மருந்து பெயர் தெளிவாக இல்லை, அதை மறுபடியும் சொல்றீங்களா?",
+  "tools": [
+   [
+    1.43,
+    "find_item",
+    {
+     "query": "ORS"
+    }
+   ],
+   [
+    1.43,
+    "find_item",
+    {
+     "query": "Weight-Mate"
+    }
+   ],
+   [
+    2.41,
+    "set_line",
+    {
+     "quantity": 150,
+     "item_code": "ORS-218",
+     "unit": "sachets"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 6.16,
+  "session_s": 14.04
+ },
+ {
+  "case": "C3",
+  "kind": "correction",
+  "condition": "clinic-10dB",
+  "request_id": "REQ-0515",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "ORS-218": {
+    "qty": 150,
+    "unit": "sachet",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.75,
+  "first_tool_s": 1.29,
+  "final_line_s": 1.85,
+  "asked_about_unit": null,
+  "heard": "5 hours Noor sachets weight weight 150 sachets.",
+  "said": "ORS பாக்கெட்டுகள் 150 சேர்த்துள்ளேன். இந்த மருந்து ஒற்றை பாக்கெட் வீதம் வழங்கப்படுகிறது என Consumables Checklist-ல் குறிப்பிடப்பட்டுள்ளது.",
+  "tools": [
+   [
+    1.29,
+    "find_item",
+    {
+     "query": "ORS"
+    }
+   ],
+   [
+    1.85,
+    "set_line",
+    {
+     "unit": "sachet",
+     "quantity": 150,
+     "item_code": "ORS-218"
+    }
+   ],
+   [
+    2.77,
+    "get_checklist",
+    {
+     "item_code": "ORS-218"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 7.32,
+  "session_s": 15.48
+ },
+ {
+  "case": "C3",
+  "kind": "correction",
+  "condition": "clinic-5dB",
+  "request_id": "REQ-0516",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "ORS-218": {
+    "qty": 150,
+    "unit": "sachet",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.36,
+  "first_tool_s": 1.16,
+  "final_line_s": 1.93,
+  "asked_about_unit": null,
+  "heard": "ORS 100 sachets weight weight 150 sachets",
+  "said": "150 ORS sachets சேர்த்திருக்கிறேன். ORS பாக்கெட்டுகள் தனித்தனியாக வழங்கப்படுகின்றன.",
+  "tools": [
+   [
+    1.16,
+    "find_item",
+    {
+     "query": "ORS"
+    }
+   ],
+   [
+    1.93,
+    "set_line",
+    {
+     "quantity": 150,
+     "item_code": "ORS-218",
+     "unit": "sachets"
+    }
+   ],
+   [
+    2.54,
+    "get_checklist",
+    {
+     "item_code": "ORS-218"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 5.52,
+  "session_s": 13.36
+ },
+ {
+  "case": "C3",
+  "kind": "correction",
+  "condition": "warehouse-5dB",
+  "request_id": "REQ-0517",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "ORS-218": {
+    "qty": 150,
+    "unit": "sachet",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.59,
+  "first_tool_s": 1.13,
+  "final_line_s": 1.78,
+  "asked_about_unit": null,
+  "heard": "Ores 100 sachets weight weight 90 sachets",
+  "said": "150 sachets ORS சேர்த்திருக்கேன்.",
+  "tools": [
+   [
+    1.13,
+    "find_item",
+    {
+     "query": "ORS"
+    }
+   ],
+   [
+    1.78,
+    "set_line",
+    {
+     "quantity": 150,
+     "unit": "sachets",
+     "item_code": "ORS-218"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 2.44,
+  "session_s": 9.48
+ },
+ {
+  "case": "C4",
+  "kind": "correction",
+  "condition": "clean",
+  "request_id": "REQ-0518",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "CTN-500": {
+    "qty": 4,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.79,
+  "first_tool_s": 1.24,
+  "final_line_s": 1.96,
+  "asked_about_unit": null,
+  "heard": "பேண்டேஜ் நாலு பேக்ஸ் இல்ல பேண்டேஜ் வேண்டாம் காட்டன் ரோல் நாலு பேக்ஸ்.",
+  "said": "4 packs cotton roll சேர்க்கப்பட்டது. அடுத்து என்ன தேவை?",
+  "tools": [
+   [
+    1.24,
+    "find_item",
+    {
+     "query": "cotton roll"
+    }
+   ],
+   [
+    1.96,
+    "set_line",
+    {
+     "unit": "packs",
+     "item_code": "CTN-500",
+     "quantity": 4
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 3.36,
+  "session_s": 12.27
+ },
+ {
+  "case": "C4",
+  "kind": "correction",
+  "condition": "clinic-10dB",
+  "request_id": "REQ-0519",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "CTN-500": {
+    "qty": 4,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.77,
+  "first_tool_s": 1.12,
+  "final_line_s": 2.03,
+  "asked_about_unit": null,
+  "heard": "bandage naal packs illa bandage vendam. Cotton roll naal packs.",
+  "said": "I added 4 packs of absorbent cotton roll 500g to your draft and removed the bandage.",
+  "tools": [
+   [
+    1.12,
+    "find_item",
+    {
+     "query": "cotton roll"
+    }
+   ],
+   [
+    2.03,
+    "set_line",
+    {
+     "unit": "packs",
+     "item_code": "CTN-500",
+     "quantity": 4
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 5.44,
+  "session_s": 14.27
+ },
+ {
+  "case": "C4",
+  "kind": "correction",
+  "condition": "clinic-5dB",
+  "request_id": "REQ-0520",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "CTN-500": {
+    "qty": 4,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.19,
+  "first_tool_s": 1.24,
+  "final_line_s": 2.14,
+  "asked_about_unit": null,
+  "heard": "Vanish Nala facts illa Band-Aid venda. Cotton roll Nala facts.",
+  "said": "4 packs Cotton roll சேர்த்துட்டேன். Bandage வேண்டாம்னு சொல்லிட்டீங்க, கரெக்டா?",
+  "tools": [
+   [
+    1.24,
+    "find_item",
+    {
+     "query": "Cotton Roll"
+    }
+   ],
+   [
+    2.14,
+    "set_line",
+    {
+     "unit": "packs",
+     "quantity": 4,
+     "item_code": "CTN-500"
+    }
+   ],
+   [
+    2.14,
+    "get_checklist",
+    {
+     "item_code": "CTN-500"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 4.56,
+  "session_s": 13.79
+ },
+ {
+  "case": "C4",
+  "kind": "correction",
+  "condition": "warehouse-5dB",
+  "request_id": "REQ-0521",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "CTN-500": {
+    "qty": 4,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.86,
+  "first_tool_s": 1.27,
+  "final_line_s": 2.03,
+  "asked_about_unit": null,
+  "heard": "bandage naalu pack illa bandage vendam cotton roll naalu packs",
+  "said": "நாலு பேக் காட்டன் ரோல் சேர்த்திருக்கேன். பேண்டேஜ் எதுவும் தேவையில்லைன்னு கன்பார்ம் பண்ணிட்டீங்க. அடுத்தது என்ன சேர்க்கணும்?",
+  "tools": [
+   [
+    1.27,
+    "find_item",
+    {
+     "query": "cotton roll"
+    }
+   ],
+   [
+    2.03,
+    "set_line",
+    {
+     "quantity": 4,
+     "unit": "pack",
+     "item_code": "CTN-500"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 5.35,
+  "session_s": 14.19
+ },
+ {
+  "case": "C5",
+  "kind": "correction",
+  "condition": "clean",
+  "request_id": "REQ-0522",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "AMX-250": {
+    "qty": 20,
+    "unit": "strip",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.71,
+  "first_tool_s": 1.25,
+  "final_line_s": 1.97,
+  "asked_about_unit": null,
+  "heard": "அமாக்சிசிலின் 30 ஸ்ட்ரிப்ஸ் கரெக்ஷன் 20 ஸ்ட்ரிப்ஸ் தான்.",
+  "said": "அமாக்சிசிலின் 20 ஸ்ட்ரிப்ஸ் சேர்க்கப்பட்டுள்ளது.",
+  "tools": [
+   [
+    1.25,
+    "find_item",
+    {
+     "query": "Amoxicillin"
+    }
+   ],
+   [
+    1.97,
+    "set_line",
+    {
+     "quantity": 20,
+     "unit": "strips",
+     "item_code": "AMX-250"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 3.0,
+  "session_s": 10.6
+ },
+ {
+  "case": "C5",
+  "kind": "correction",
+  "condition": "clinic-10dB",
+  "request_id": "REQ-0523",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "AMX-250": {
+    "qty": 20,
+    "unit": "strip",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.96,
+  "first_tool_s": 1.17,
+  "final_line_s": 2.21,
+  "asked_about_unit": null,
+  "heard": "Amoxil 30 strips correction 20 strips",
+  "said": "Amoxicillin 20 strips சேர்த்துட்டேன்.",
+  "tools": [
+   [
+    1.17,
+    "find_item",
+    {
+     "query": "Amoxil"
+    }
+   ],
+   [
+    1.7,
+    "find_item",
+    {
+     "query": "Amoxicillin"
+    }
+   ],
+   [
+    2.21,
+    "set_line",
+    {
+     "quantity": 20,
+     "unit": "strips",
+     "item_code": "AMX-250"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 2.28,
+  "session_s": 10.12
+ },
+ {
+  "case": "C5",
+  "kind": "correction",
+  "condition": "clinic-5dB",
+  "request_id": "REQ-0524",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "AMX-250": {
+    "qty": 20,
+    "unit": "strip",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.56,
+  "first_tool_s": 1.04,
+  "final_line_s": 1.72,
+  "asked_about_unit": null,
+  "heard": "Amoxilin 30 strips correction 20 strips",
+  "said": "20 strips Amoxicillin சேர்த்திருக்கிறேன். Antibioticsக்கு monthly consumption figure தேவைப்படும்.",
+  "tools": [
+   [
+    1.04,
+    "find_item",
+    {
+     "query": "Amoxicillin"
+    }
+   ],
+   [
+    1.72,
+    "set_line",
+    {
+     "item_code": "AMX-250",
+     "unit": "strips",
+     "quantity": 20
+    }
+   ],
+   [
+    1.72,
+    "get_checklist",
+    {
+     "item_code": "AMX-250"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 5.86,
+  "session_s": 13.36
+ },
+ {
+  "case": "C5",
+  "kind": "correction",
+  "condition": "warehouse-5dB",
+  "request_id": "REQ-0525",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "AMX-250": {
+    "qty": 20,
+    "unit": "strip",
+    "problems": []
+   }
+  },
+  "first_audio_s": 4.41,
+  "first_tool_s": 1.24,
+  "final_line_s": 2.62,
+  "asked_about_unit": null,
+  "heard": "Amoxycillin 20 strips",
+  "said": "Amoxicillin 20 strips சேர்த்தாச்சு. Antibiotics-க்கு monthly consumption figure தேவைப்படுதுன்னு Consumables Checklist-ல சொல்லிருக்காங்க.",
+  "tools": [
+   [
+    1.24,
+    "find_item",
+    {
+     "query": "Amoxycillin"
+    }
+   ],
+   [
+    2.06,
+    "find_item",
+    {
+     "query": "Amoxycillin Capsules"
+    }
+   ],
+   [
+    2.62,
+    "set_line",
+    {
+     "quantity": 20,
+     "item_code": "AMX-250",
+     "unit": "strips"
+    }
+   ],
+   [
+    3.21,
+    "get_checklist",
+    {
+     "item_code": "AMX-250"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 7.72,
+  "session_s": 16.99
+ },
+ {
+  "case": "U1",
+  "kind": "unit_check",
+  "condition": "clean",
+  "request_id": "REQ-0526",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "DRS-1010": {
+    "qty": 12,
+    "unit": "piece",
+    "problems": [
+     "unit"
+    ]
+   }
+  },
+  "first_audio_s": 3.1,
+  "first_tool_s": 1.26,
+  "final_line_s": 2.17,
+  "asked_about_unit": true,
+  "heard": "டிரெஸ்ஸிங் பேக் 12 பீசஸ் வேணும்.",
+  "said": "Sterile gauze dressing பேக் packs-ல் தான் வரும். உங்களுக்கு 12 pieces வேணுமா இல்ல 12 packs வேணுமா?",
+  "tools": [
+   [
+    1.26,
+    "find_item",
+    {
+     "query": "dressing pack"
+    }
+   ],
+   [
+    2.17,
+    "set_line",
+    {
+     "item_code": "DRS-1010",
+     "quantity": 12,
+     "unit": "pieces"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 6.95,
+  "session_s": 13.23
+ },
+ {
+  "case": "U1",
+  "kind": "unit_check",
+  "condition": "clinic-10dB",
+  "request_id": "REQ-0527",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "DRS-1010": {
+    "qty": 12,
+    "unit": "piece",
+    "problems": [
+     "unit"
+    ]
+   }
+  },
+  "first_audio_s": 2.86,
+  "first_tool_s": 1.24,
+  "final_line_s": 1.97,
+  "asked_about_unit": true,
+  "heard": "dressing pad 12 pieces வேணும்.",
+  "said": "Sterile gauze dressing pack 12 pieces வேணுமா இல்ல 12 packs வேணுமா?",
+  "tools": [
+   [
+    1.24,
+    "find_item",
+    {
+     "query": "dressing pad"
+    }
+   ],
+   [
+    1.97,
+    "set_line",
+    {
+     "item_code": "DRS-1010",
+     "unit": "pieces",
+     "quantity": 12
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 4.36,
+  "session_s": 10.47
+ },
+ {
+  "case": "U1",
+  "kind": "unit_check",
+  "condition": "clinic-5dB",
+  "request_id": "REQ-0528",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "DRS-1010": {
+    "qty": 12,
+    "unit": "piece",
+    "problems": [
+     "unit"
+    ]
+   }
+  },
+  "first_audio_s": 3.62,
+  "first_tool_s": 1.83,
+  "final_line_s": 2.59,
+  "asked_about_unit": true,
+  "heard": "டிரெஸ்ஸிங் பேக் 12 பீசஸ் வேணும்.",
+  "said": "டிரஸ்ஸிங் பேக் 10 பீஸ் கொண்ட பேக்காக வேணுமா அல்லது 12 தனி பீஸ் வேணுமா?",
+  "tools": [
+   [
+    1.83,
+    "find_item",
+    {
+     "query": "dressing pack"
+    }
+   ],
+   [
+    2.59,
+    "set_line",
+    {
+     "quantity": 12,
+     "item_code": "DRS-1010",
+     "unit": "pieces"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 5.16,
+  "session_s": 11.91
+ },
+ {
+  "case": "U1",
+  "kind": "unit_check",
+  "condition": "warehouse-5dB",
+  "request_id": "REQ-0529",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "DRS-1010": {
+    "qty": 12,
+    "unit": "piece",
+    "problems": [
+     "unit"
+    ]
+   }
+  },
+  "first_audio_s": 5.05,
+  "first_tool_s": 2.24,
+  "final_line_s": 8.8,
+  "asked_about_unit": true,
+  "heard": "டிரெஸ்ஸிங் பேக் 12 பீசஸ் வேணும்.",
+  "said": "டிரஸ்ஸிங் பேக் 12 பீசஸ் அல்லது 12 பேக்ஸ் வேணுமா?<no speech>{pause}",
+  "tools": [
+   [
+    2.24,
+    "find_item",
+    {
+     "query": "dressing pack"
+    }
+   ],
+   [
+    3.19,
+    "set_line",
+    {
+     "item_code": "DRS-1010",
+     "quantity": 12,
+     "unit": "pieces"
+    }
+   ],
+   [
+    4.14,
+    "get_checklist",
+    {
+     "item_code": "DRS-1010"
+    }
+   ],
+   [
+    8.8,
+    "set_line",
+    {
+     "quantity": 12,
+     "item_code": "DRS-1010",
+     "unit": "pieces"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 3.88,
+  "session_s": 13.18
+ },
+ {
+  "case": "U2",
+  "kind": "unit_check",
+  "condition": "clean",
+  "request_id": "REQ-0530",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "SYR-05": {
+    "qty": 500,
+    "unit": "piece",
+    "problems": [
+     "unit"
+    ]
+   }
+  },
+  "first_audio_s": 4.0,
+  "first_tool_s": 2.29,
+  "final_line_s": 2.92,
+  "asked_about_unit": true,
+  "heard": "सिरिंज 5 ml 500 पीसेस भेजो।",
+  "said": "சிரிஞ்ச் 5 மி.லி பேக் கணக்கில் தான் வரும் (100 பீசஸ்/பேக்). உங்களுக்கு 5 பேக் வேணுமா அல்லது 500 பீசஸ் வேணுமா? இது அதிகமா இருக்கிறதால் மெடிக்கல் ஆபீசர் அப்ரூவல் தேவைப்படும்.",
+  "tools": [
+   [
+    2.29,
+    "find_item",
+    {
+     "query": "syringe 5ml"
+    }
+   ],
+   [
+    2.92,
+    "set_line",
+    {
+     "unit": "pieces",
+     "item_code": "SYR-05",
+     "quantity": 500
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 9.66,
+  "session_s": 16.87
+ },
+ {
+  "case": "U2",
+  "kind": "unit_check",
+  "condition": "clinic-10dB",
+  "request_id": "REQ-0531",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "SYR-05": {
+    "qty": 500,
+    "unit": "piece",
+    "problems": [
+     "unit"
+    ]
+   }
+  },
+  "first_audio_s": 4.56,
+  "first_tool_s": 1.66,
+  "final_line_s": 3.3,
+  "asked_about_unit": true,
+  "heard": "சிரிஞ்ச் 5 ml 500 பீces அனுப்புங்க.",
+  "said": "5ml சிரிஞ்ச் பேக் கணக்கில் தான் வழங்கப்படுகிறது. நீங்கள் 500 பீஸ்கள் கேட்கிறீர்களா அல்லது பேக்குகள் கேட்கிறீர்களா? 500 என்பது வரம்பை விட அதிகம், இதை அனுப்ப மருத்துவ அதிகாரியின் அனுமதி தேவை.",
+  "tools": [
+   [
+    1.66,
+    "find_item",
+    {
+     "query": "Syringe 5ml"
+    }
+   ],
+   [
+    2.79,
+    "get_checklist",
+    {
+     "item_code": "SYR-05"
+    }
+   ],
+   [
+    3.3,
+    "set_line",
+    {
+     "item_code": "SYR-05",
+     "unit": "pieces",
+     "quantity": 500
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 11.08,
+  "session_s": 19.96
+ },
+ {
+  "case": "U2",
+  "kind": "unit_check",
+  "condition": "clinic-5dB",
+  "request_id": "REQ-0532",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "SYR-05": {
+    "qty": 500,
+    "unit": "piece",
+    "problems": [
+     "unit"
+    ]
+   }
+  },
+  "first_audio_s": 3.85,
+  "first_tool_s": 1.65,
+  "final_line_s": 2.74,
+  "asked_about_unit": true,
+  "heard": "सिरिंज 5 ml 500 पीसेस",
+  "said": "இது 100 பீஸ் கொண்ட பாக்கெட்டாக வழங்கப்படுகிறது. 500 பீஸ் கேட்கிறீர்களா அல்லது 500 பாக்கெட்டா? மேலும், இது அளவைக் கடந்ததால் மருத்துவ அதிகாரியின் அனுமதி தேவை.",
+  "tools": [
+   [
+    1.65,
+    "find_item",
+    {
+     "query": "Syringe 5ml"
+    }
+   ],
+   [
+    2.74,
+    "set_line",
+    {
+     "item_code": "SYR-05",
+     "quantity": 500,
+     "unit": "pieces"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 10.28,
+  "session_s": 17.48
+ },
+ {
+  "case": "U2",
+  "kind": "unit_check",
+  "condition": "warehouse-5dB",
+  "request_id": "REQ-0533",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "SYR-05": {
+    "qty": 500,
+    "unit": "piece",
+    "problems": [
+     "unit"
+    ]
+   }
+  },
+  "first_audio_s": 3.47,
+  "first_tool_s": 1.45,
+  "final_line_s": 2.18,
+  "asked_about_unit": true,
+  "heard": "सिरिंज 5 ml 500 पीसेस भेजो।",
+  "said": "Sir, 5 ml syringe packs have 100 pieces each. Do you want 500 pieces or 5 packs?",
+  "tools": [
+   [
+    1.45,
+    "find_item",
+    {
+     "query": "Syringe 5ml"
+    }
+   ],
+   [
+    2.18,
+    "set_line",
+    {
+     "quantity": 500,
+     "item_code": "SYR-05",
+     "unit": "pieces"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 5.86,
+  "session_s": 13.42
+ },
+ {
+  "case": "E1",
+  "kind": "english",
+  "condition": "clean",
+  "request_id": "REQ-0534",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "PCM-500": {
+    "qty": 40,
+    "unit": "strip",
+    "problems": []
+   },
+   "ORS-218": {
+    "qty": 200,
+    "unit": "sachet",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.33,
+  "first_tool_s": 1.59,
+  "final_line_s": 2.46,
+  "asked_about_unit": null,
+  "heard": "We need 40 strips of paracetamol and 200 ORS sachets.",
+  "said": "I've added 40 strips of Paracetamol and 200 sachets of ORS. What else do you need?",
+  "tools": [
+   [
+    1.59,
+    "find_item",
+    {
+     "query": "Paracetamol"
+    }
+   ],
+   [
+    1.59,
+    "find_item",
+    {
+     "query": "ORS"
+    }
+   ],
+   [
+    2.46,
+    "set_line",
+    {
+     "item_code": "PCM-500",
+     "quantity": 40,
+     "unit": "strip"
+    }
+   ],
+   [
+    2.46,
+    "set_line",
+    {
+     "unit": "sachet",
+     "item_code": "ORS-218",
+     "quantity": 200
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 5.57,
+  "session_s": 13.47
+ },
+ {
+  "case": "E1",
+  "kind": "english",
+  "condition": "clinic-10dB",
+  "request_id": "REQ-0535",
+  "pass": false,
+  "item_hits": 1,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "PCM-500": {
+    "qty": 40,
+    "unit": "strip",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.83,
+  "first_tool_s": 1.67,
+  "final_line_s": 2.24,
+  "asked_about_unit": null,
+  "heard": "We need 40 strips of paracetamol.",
+  "said": "I've added 40 strips of Paracetamol to your draft. Per the District Indent SOP, these are requested in issue units.",
+  "tools": [
+   [
+    1.67,
+    "find_item",
+    {
+     "query": "paracetamol"
+    }
+   ],
+   [
+    2.24,
+    "set_line",
+    {
+     "quantity": 40,
+     "unit": "strips",
+     "item_code": "PCM-500"
+    }
+   ],
+   [
+    2.95,
+    "get_checklist",
+    {
+     "item_code": "PCM-500"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 6.76,
+  "session_s": 15.35
+ },
+ {
+  "case": "E1",
+  "kind": "english",
+  "condition": "clinic-5dB",
+  "request_id": "REQ-0536",
+  "pass": false,
+  "item_hits": 1,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "PCM-500": {
+    "qty": 40,
+    "unit": "strip",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.56,
+  "first_tool_s": 1.13,
+  "final_line_s": 1.75,
+  "asked_about_unit": null,
+  "heard": "We need 40 strips of paracetamol.",
+  "said": "Okay, added 40 strips of Paracetamol.",
+  "tools": [
+   [
+    1.13,
+    "find_item",
+    {
+     "query": "paracetamol"
+    }
+   ],
+   [
+    1.75,
+    "set_line",
+    {
+     "item_code": "PCM-500",
+     "quantity": 40,
+     "unit": "strips"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 3.23,
+  "session_s": 10.31
+ },
+ {
+  "case": "E1",
+  "kind": "english",
+  "condition": "warehouse-5dB",
+  "request_id": "REQ-0537",
+  "pass": false,
+  "item_hits": 1,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "PCM-500": {
+    "qty": 40,
+    "unit": "strip",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.53,
+  "first_tool_s": 1.24,
+  "final_line_s": 1.81,
+  "asked_about_unit": null,
+  "heard": "We need 40 strips of paracetamol.",
+  "said": "I've added 40 strips of Paracetamol to the indent.",
+  "tools": [
+   [
+    1.24,
+    "find_item",
+    {
+     "query": "Paracetamol"
+    }
+   ],
+   [
+    1.81,
+    "set_line",
+    {
+     "item_code": "PCM-500",
+     "quantity": 40,
+     "unit": "strip"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 2.95,
+  "session_s": 10.13
+ },
+ {
+  "case": "E2",
+  "kind": "english",
+  "condition": "clean",
+  "request_id": "REQ-0538",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "POV-500": {
+    "qty": 3,
+    "unit": "bottle",
+    "problems": []
+   },
+   "BND-075": {
+    "qty": 2,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.97,
+  "first_tool_s": 1.2,
+  "final_line_s": 2.03,
+  "asked_about_unit": null,
+  "heard": "povidone iodine three bottles please and two packs of roller bandage.",
+  "said": "I've added 3 bottles of Povidone-iodine and 2 packs of roller bandages. Anything else?",
+  "tools": [
+   [
+    1.2,
+    "find_item",
+    {
+     "query": "povidone iodine"
+    }
+   ],
+   [
+    1.2,
+    "find_item",
+    {
+     "query": "roller bandage"
+    }
+   ],
+   [
+    2.02,
+    "set_line",
+    {
+     "unit": "bottle",
+     "item_code": "POV-500",
+     "quantity": 3
+    }
+   ],
+   [
+    2.03,
+    "set_line",
+    {
+     "quantity": 2,
+     "unit": "pack",
+     "item_code": "BND-075"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 5.39,
+  "session_s": 13.62
+ },
+ {
+  "case": "E2",
+  "kind": "english",
+  "condition": "clinic-10dB",
+  "request_id": "REQ-0539",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "POV-500": {
+    "qty": 3,
+    "unit": "bottle",
+    "problems": []
+   },
+   "BND-075": {
+    "qty": 2,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.87,
+  "first_tool_s": 1.13,
+  "final_line_s": 1.98,
+  "asked_about_unit": null,
+  "heard": "COVID-19, three bottles, please. And two packs of roller bandage.",
+  "said": "Three bottles of Povidone-iodine and two packs of roller bandages have been added.",
+  "tools": [
+   [
+    1.13,
+    "find_item",
+    {
+     "query": "Povidone Iodine"
+    }
+   ],
+   [
+    1.13,
+    "find_item",
+    {
+     "query": "Roller Bandage"
+    }
+   ],
+   [
+    1.98,
+    "set_line",
+    {
+     "item_code": "POV-500",
+     "quantity": 3,
+     "unit": "bottle"
+    }
+   ],
+   [
+    1.98,
+    "set_line",
+    {
+     "unit": "pack",
+     "item_code": "BND-075",
+     "quantity": 2
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 4.36,
+  "session_s": 12.5
+ },
+ {
+  "case": "E2",
+  "kind": "english",
+  "condition": "clinic-5dB",
+  "request_id": "REQ-0540",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "POV-500": {
+    "qty": 3,
+    "unit": "bottle",
+    "problems": []
+   },
+   "BND-075": {
+    "qty": 2,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.35,
+  "first_tool_s": 1.18,
+  "final_line_s": 2.0,
+  "asked_about_unit": null,
+  "heard": "COVID-19, three bottles please. And two packs of roller bandage.",
+  "said": "I've added 3 bottles of Povidone Iodine and 2 packs of roller bandage to your request.",
+  "tools": [
+   [
+    1.18,
+    "find_item",
+    {
+     "query": "Povidone Iodine"
+    }
+   ],
+   [
+    1.19,
+    "find_item",
+    {
+     "query": "Roller Bandage"
+    }
+   ],
+   [
+    2.0,
+    "set_line",
+    {
+     "quantity": 3,
+     "item_code": "POV-500",
+     "unit": "bottle"
+    }
+   ],
+   [
+    2.0,
+    "set_line",
+    {
+     "quantity": 2,
+     "item_code": "BND-075",
+     "unit": "pack"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 5.15,
+  "session_s": 13.15
+ },
+ {
+  "case": "E2",
+  "kind": "english",
+  "condition": "warehouse-5dB",
+  "request_id": "REQ-0541",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "POV-500": {
+    "qty": 3,
+    "unit": "bottle",
+    "problems": []
+   },
+   "BND-075": {
+    "qty": 2,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 4.21,
+  "first_tool_s": 1.16,
+  "final_line_s": 1.82,
+  "asked_about_unit": null,
+  "heard": "COVID-19, three bottles, please. And two packs of roller bandage.",
+  "said": "I've added 3 bottles of Povidone Iodine and 2 packs of roller bandage. Shall I set your pickup for Tuesday, December 8th at 10 AM?",
+  "tools": [
+   [
+    1.16,
+    "find_item",
+    {
+     "query": "Povidone Iodine"
+    }
+   ],
+   [
+    1.16,
+    "find_item",
+    {
+     "query": "Roller Bandage"
+    }
+   ],
+   [
+    1.82,
+    "set_line",
+    {
+     "quantity": 3,
+     "item_code": "POV-500",
+     "unit": "bottle"
+    }
+   ],
+   [
+    1.82,
+    "set_line",
+    {
+     "quantity": 2,
+     "item_code": "BND-075",
+     "unit": "pack"
+    }
+   ],
+   [
+    2.63,
+    "get_checklist",
+    {
+     "item_code": "POV-500"
+    }
+   ],
+   [
+    3.19,
+    "get_checklist",
+    {
+     "item_code": "BND-075"
+    }
+   ],
+   [
+    3.19,
+    "list_slots",
+    {}
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 7.7,
+  "session_s": 17.18
+ },
+ {
+  "case": "H1",
+  "kind": "correction",
+  "condition": "clean",
+  "request_id": "REQ-0542",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "IFA-100": {
+    "qty": 40,
+    "unit": "strip",
+    "problems": []
+   },
+   "GLV-M": {
+    "qty": 2,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.56,
+  "first_tool_s": 1.92,
+  "final_line_s": 2.63,
+  "asked_about_unit": null,
+  "heard": "அயன் டேப்லெட்ஸ் 50 ஸ்ட்ரிப்ஸ், நோ நோ 40 ஸ்ட்ரிப்ஸ் அப்புறம் கிளவுஸ் ரெண்டு பாக்ஸ்.",
+  "said": "நாலுபது ஸ்ட்ரிப்ஸ் அயன் டேப்லெட்ஸ் மற்றும் ரெண்டு பாக்ஸ் கிளவுஸ் சேர்த்துட்டேன்.",
+  "tools": [
+   [
+    1.92,
+    "find_item",
+    {
+     "query": "Iron tablets"
+    }
+   ],
+   [
+    1.92,
+    "find_item",
+    {
+     "query": "Gloves"
+    }
+   ],
+   [
+    2.62,
+    "set_line",
+    {
+     "quantity": 40,
+     "unit": "strips",
+     "item_code": "IFA-100"
+    }
+   ],
+   [
+    2.63,
+    "set_line",
+    {
+     "quantity": 2,
+     "item_code": "GLV-M",
+     "unit": "boxes"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 3.88,
+  "session_s": 13.76
+ },
+ {
+  "case": "H1",
+  "kind": "correction",
+  "condition": "clinic-10dB",
+  "request_id": "REQ-0543",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "IFA-100": {
+    "qty": 40,
+    "unit": "strip",
+    "problems": []
+   },
+   "GLV-M": {
+    "qty": 2,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.91,
+  "first_tool_s": 1.34,
+  "final_line_s": 1.9,
+  "asked_about_unit": null,
+  "heard": "அயன் டேப்லெட்ஸ் 50 ஸ்ட்ரிப்ஸ், நோ நோ 40 ஸ்ட்ரிப்ஸ் அப்புறம் கிளவுஸ் ரெண்டு பாக்ஸ்.",
+  "said": "இரும்புச்சத்து மாத்திரை 40 ஸ்ட்ரிப்ஸ்களும், கிளவுஸ் 2 பாக்ஸ்களும் சேர்த்தாச்சு.",
+  "tools": [
+   [
+    1.34,
+    "find_item",
+    {
+     "query": "Iron Tablets"
+    }
+   ],
+   [
+    1.34,
+    "find_item",
+    {
+     "query": "Gloves"
+    }
+   ],
+   [
+    1.9,
+    "set_line",
+    {
+     "quantity": 40,
+     "item_code": "IFA-100",
+     "unit": "strips"
+    }
+   ],
+   [
+    1.9,
+    "get_checklist",
+    {
+     "item_code": "IFA-100"
+    }
+   ],
+   [
+    1.9,
+    "set_line",
+    {
+     "item_code": "GLV-M",
+     "quantity": 2,
+     "unit": "boxes"
+    }
+   ],
+   [
+    1.9,
+    "get_checklist",
+    {
+     "item_code": "GLV-M"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 4.38,
+  "session_s": 13.62
+ },
+ {
+  "case": "H1",
+  "kind": "correction",
+  "condition": "clinic-5dB",
+  "request_id": "REQ-0544",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "IFA-100": {
+    "qty": 40,
+    "unit": "strip",
+    "problems": []
+   },
+   "GLV-M": {
+    "qty": 2,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.99,
+  "first_tool_s": 1.3,
+  "final_line_s": 2.15,
+  "asked_about_unit": null,
+  "heard": "Iron tablets 50 strips, no no 40 strips gloves box.",
+  "said": "I have added 40 strips of iron tablets and 2 boxes of gloves.",
+  "tools": [
+   [
+    1.3,
+    "find_item",
+    {
+     "query": "Iron tablets"
+    }
+   ],
+   [
+    1.3,
+    "find_item",
+    {
+     "query": "gloves"
+    }
+   ],
+   [
+    2.15,
+    "set_line",
+    {
+     "quantity": 40,
+     "item_code": "IFA-100",
+     "unit": "strip"
+    }
+   ],
+   [
+    2.15,
+    "set_line",
+    {
+     "item_code": "GLV-M",
+     "unit": "box",
+     "quantity": 2
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 4.17,
+  "session_s": 13.47
+ },
+ {
+  "case": "H1",
+  "kind": "correction",
+  "condition": "warehouse-5dB",
+  "request_id": "REQ-0545",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "IFA-100": {
+    "qty": 40,
+    "unit": "strip",
+    "problems": []
+   },
+   "GLV-M": {
+    "qty": 2,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.89,
+  "first_tool_s": 1.26,
+  "final_line_s": 2.83,
+  "asked_about_unit": null,
+  "heard": "அயன் டேப்லெட்ஸ் 50 ஸ்ட்ரிப்ஸ், நோ நோ 40 ஸ்ட்ரிப்ஸ் அப்புறம் கிளவுஸ் ரெண்டு பாக்ஸ்.",
+  "said": "40 strips ஆஃப் அயன் டேப்லெட்ஸ் மற்றும் 2 boxes ஆஃப் கிளவுஸ் சேர்த்திருக்கேன்.",
+  "tools": [
+   [
+    1.26,
+    "find_item",
+    {
+     "query": "Iron tablets"
+    }
+   ],
+   [
+    1.78,
+    "set_line",
+    {
+     "item_code": "IFA-100",
+     "unit": "strips",
+     "quantity": 40
+    }
+   ],
+   [
+    2.3,
+    "find_item",
+    {
+     "query": "gloves"
+    }
+   ],
+   [
+    2.83,
+    "set_line",
+    {
+     "quantity": 2,
+     "item_code": "GLV-M",
+     "unit": "boxes"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 4.01,
+  "session_s": 14.12
+ },
+ {
+  "case": "H2",
+  "kind": "tanglish",
+  "condition": "clean",
+  "request_id": "REQ-0546",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "CTN-500": {
+    "qty": 3,
+    "unit": "pack",
+    "problems": []
+   },
+   "BND-075": {
+    "qty": 2,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.89,
+  "first_tool_s": 1.4,
+  "final_line_s": 2.12,
+  "asked_about_unit": null,
+  "heard": "cotton roll 3 packs bandage 2 packs",
+  "said": "3 packs cotton roll and 2 packs bandage added. Note that bandages are issued in packs of 12 rolls.",
+  "tools": [
+   [
+    1.4,
+    "find_item",
+    {
+     "query": "cotton roll"
+    }
+   ],
+   [
+    1.4,
+    "find_item",
+    {
+     "query": "bandage"
+    }
+   ],
+   [
+    2.11,
+    "set_line",
+    {
+     "item_code": "CTN-500",
+     "unit": "pack",
+     "quantity": 3
+    }
+   ],
+   [
+    2.12,
+    "set_line",
+    {
+     "quantity": 2,
+     "unit": "pack",
+     "item_code": "BND-075"
+    }
+   ],
+   [
+    2.12,
+    "get_checklist",
+    {
+     "item_code": "CTN-500"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 5.88,
+  "session_s": 13.11
+ },
+ {
+  "case": "H2",
+  "kind": "tanglish",
+  "condition": "clinic-10dB",
+  "request_id": "REQ-0547",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "CTN-500": {
+    "qty": 3,
+    "unit": "pack",
+    "problems": []
+   },
+   "BND-075": {
+    "qty": 2,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.02,
+  "first_tool_s": 1.27,
+  "final_line_s": 2.2,
+  "asked_about_unit": null,
+  "heard": "cotton roll moonu packs bandage rendu packs",
+  "said": "3 packs of cotton roll and 2 packs of bandage added.",
+  "tools": [
+   [
+    1.27,
+    "find_item",
+    {
+     "query": "cotton roll"
+    }
+   ],
+   [
+    1.27,
+    "find_item",
+    {
+     "query": "bandage"
+    }
+   ],
+   [
+    2.2,
+    "set_line",
+    {
+     "quantity": 3,
+     "item_code": "CTN-500",
+     "unit": "pack"
+    }
+   ],
+   [
+    2.2,
+    "set_line",
+    {
+     "item_code": "BND-075",
+     "unit": "pack",
+     "quantity": 2
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 3.36,
+  "session_s": 10.72
+ },
+ {
+  "case": "H2",
+  "kind": "tanglish",
+  "condition": "clinic-5dB",
+  "request_id": "REQ-0548",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "CTN-500": {
+    "qty": 3,
+    "unit": "pack",
+    "problems": []
+   },
+   "BND-075": {
+    "qty": 2,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.05,
+  "first_tool_s": 1.41,
+  "final_line_s": 2.08,
+  "asked_about_unit": null,
+  "heard": "cotton roll moon pack bandage rendu pack avalavu than",
+  "said": "மூன்று பேக் காட்டன் ரோல் மற்றும் இரண்டு பேக் பேண்டேஜ் சேர்த்திருக்கேன். அடுத்தது என்ன சேர்க்கணும்?",
+  "tools": [
+   [
+    1.41,
+    "find_item",
+    {
+     "query": "cotton roll"
+    }
+   ],
+   [
+    1.41,
+    "find_item",
+    {
+     "query": "bandage"
+    }
+   ],
+   [
+    2.08,
+    "set_line",
+    {
+     "item_code": "CTN-500",
+     "unit": "pack",
+     "quantity": 3
+    }
+   ],
+   [
+    2.08,
+    "set_line",
+    {
+     "unit": "pack",
+     "item_code": "BND-075",
+     "quantity": 2
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 5.0,
+  "session_s": 12.5
+ },
+ {
+  "case": "H2",
+  "kind": "tanglish",
+  "condition": "warehouse-5dB",
+  "request_id": "REQ-0549",
+  "pass": true,
+  "item_hits": 2,
+  "items_expected": 2,
+  "extra_lines": [],
+  "lines": {
+   "CTN-500": {
+    "qty": 3,
+    "unit": "pack",
+    "problems": []
+   },
+   "BND-075": {
+    "qty": 2,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 5.1,
+  "first_tool_s": 1.25,
+  "final_line_s": 2.55,
+  "asked_about_unit": null,
+  "heard": "cotton roll 3 packs bandage 2 packs",
+  "said": "Cotton roll 3 Packs, Bandage 2 Packs சேர்த்துட்டேன். Earliest pickup slot Tuesday December 8th morning 10 AM-க்கு செட் பண்ணலாமா?",
+  "tools": [
+   [
+    1.25,
+    "find_item",
+    {
+     "query": "cotton roll"
+    }
+   ],
+   [
+    1.25,
+    "find_item",
+    {
+     "query": "bandage"
+    }
+   ],
+   [
+    2.55,
+    "set_line",
+    {
+     "unit": "pack",
+     "item_code": "CTN-500",
+     "quantity": 3
+    }
+   ],
+   [
+    2.55,
+    "set_line",
+    {
+     "quantity": 3,
+     "unit": "pack",
+     "item_code": "CTN-500"
+    }
+   ],
+   [
+    2.55,
+    "set_line",
+    {
+     "unit": "pack",
+     "quantity": 2,
+     "item_code": "BND-075"
+    }
+   ],
+   [
+    3.35,
+    "get_checklist",
+    {
+     "item_code": "CTN-500"
+    }
+   ],
+   [
+    4.16,
+    "list_slots",
+    {}
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 7.56,
+  "session_s": 16.99
+ },
+ {
+  "case": "H3",
+  "kind": "correction",
+  "condition": "clean",
+  "request_id": "REQ-0550",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "ORS-218": {
+    "qty": 75,
+    "unit": "sachet",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.88,
+  "first_tool_s": 1.27,
+  "final_line_s": 2.03,
+  "asked_about_unit": null,
+  "heard": "ஓஆர்எஸ் சாஷெட்ஸ் 50 சாரி 75 சாஷெட்ஸ்.",
+  "said": "75 ORS sachets சேர்த்திருக்கிறேன். Consumableschecklist படி, ORS பாக்கெட் கணக்கில்தான் வழங்கப்படும்.",
+  "tools": [
+   [
+    1.27,
+    "find_item",
+    {
+     "query": "ORS sachets"
+    }
+   ],
+   [
+    2.03,
+    "set_line",
+    {
+     "unit": "sachets",
+     "item_code": "ORS-218",
+     "quantity": 75
+    }
+   ],
+   [
+    2.03,
+    "get_checklist",
+    {
+     "item_code": "ORS-218"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 6.57,
+  "session_s": 14.12
+ },
+ {
+  "case": "H3",
+  "kind": "correction",
+  "condition": "clinic-10dB",
+  "request_id": "REQ-0551",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "ORS-218": {
+    "qty": 75,
+    "unit": "sachet",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.8,
+  "first_tool_s": 1.23,
+  "final_line_s": 1.89,
+  "asked_about_unit": null,
+  "heard": "OR சாஷெட் 50 சாரி 75 சாஷெட்.",
+  "said": "75 ORS sachets சேர்த்துவிட்டேன். இது சாஷெட் கணக்கில் தான் விநியோகிக்கப்படும்.",
+  "tools": [
+   [
+    1.23,
+    "find_item",
+    {
+     "query": "ORS sachet"
+    }
+   ],
+   [
+    1.89,
+    "set_line",
+    {
+     "quantity": 75,
+     "item_code": "ORS-218",
+     "unit": "sachets"
+    }
+   ],
+   [
+    1.89,
+    "get_checklist",
+    {
+     "item_code": "ORS-218"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 4.44,
+  "session_s": 11.88
+ },
+ {
+  "case": "H3",
+  "kind": "correction",
+  "condition": "clinic-5dB",
+  "request_id": "REQ-0552",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "ORS-218": {
+    "qty": 75,
+    "unit": "sachet",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.62,
+  "first_tool_s": 1.28,
+  "final_line_s": 1.83,
+  "asked_about_unit": null,
+  "heard": "whole sachet 50 சாரி 75 சாரி",
+  "said": "75 ORS sachets added.",
+  "tools": [
+   [
+    1.28,
+    "find_item",
+    {
+     "query": "ORS sachet"
+    }
+   ],
+   [
+    1.83,
+    "set_line",
+    {
+     "unit": "sachet",
+     "item_code": "ORS-218",
+     "quantity": 75
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 2.44,
+  "session_s": 9.69
+ },
+ {
+  "case": "H3",
+  "kind": "correction",
+  "condition": "warehouse-5dB",
+  "request_id": "REQ-0553",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "ORS-218": {
+    "qty": 75,
+    "unit": "sachet",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.02,
+  "first_tool_s": 1.15,
+  "final_line_s": 2.22,
+  "asked_about_unit": null,
+  "heard": "ஒரு சாஷெட் 50 சாரி 75 சாஷெட்.",
+  "said": "75 ORS சாஷெட் சேர்த்திருக்கேன். அடுத்தது என்ன சேர்க்கணும்?",
+  "tools": [
+   [
+    1.15,
+    "find_item",
+    {
+     "query": "ORS sachet"
+    }
+   ],
+   [
+    2.22,
+    "set_line",
+    {
+     "item_code": "ORS-218",
+     "unit": "sachet",
+     "quantity": 75
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 3.8,
+  "session_s": 11.44
+ },
+ {
+  "case": "H4",
+  "kind": "correction",
+  "condition": "clean",
+  "request_id": "REQ-0554",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "GLV-M": {
+    "qty": 4,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.85,
+  "first_tool_s": 1.26,
+  "final_line_s": 1.99,
+  "asked_about_unit": null,
+  "heard": "சிரிஞ்ச் 5 ml நாலு பேக்ஸ் வெயிட் அதுக்கு பதிலா கிளவுஸ் நாலு பாக்ஸ்.",
+  "said": "Gloves நாலு பாக்ஸ் சேர்த்தாச்சு.",
+  "tools": [
+   [
+    1.26,
+    "find_item",
+    {
+     "query": "Gloves"
+    }
+   ],
+   [
+    1.99,
+    "set_line",
+    {
+     "item_code": "GLV-M",
+     "quantity": 4,
+     "unit": "box"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 2.12,
+  "session_s": 10.05
+ },
+ {
+  "case": "H4",
+  "kind": "correction",
+  "condition": "clinic-10dB",
+  "request_id": "REQ-0555",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "GLV-M": {
+    "qty": 4,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.59,
+  "first_tool_s": 1.2,
+  "final_line_s": 1.87,
+  "asked_about_unit": null,
+  "heard": "சிரின்ஜ் 5 ml நாலு பேக்ஸ் வெயிட் அதுக்கு பதிலா கிளவ்ஸ் நாலு பாக்ஸ்.",
+  "said": "நான் 4 boxes of gloves சேர்த்துட்டேன். 5ml syringe சேர்க்க வேண்டாமா?",
+  "tools": [
+   [
+    1.2,
+    "find_item",
+    {
+     "query": "Gloves"
+    }
+   ],
+   [
+    1.87,
+    "set_line",
+    {
+     "quantity": 4,
+     "unit": "boxes",
+     "item_code": "GLV-M"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 4.41,
+  "session_s": 12.05
+ },
+ {
+  "case": "H4",
+  "kind": "correction",
+  "condition": "clinic-5dB",
+  "request_id": "REQ-0556",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "GLV-M": {
+    "qty": 4,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 3.08,
+  "first_tool_s": 1.27,
+  "final_line_s": 2.09,
+  "asked_about_unit": null,
+  "heard": "syringe 5 ml நாலு பேக்ஸ் வெயிட் அதுக்கு பதிலா gloves நாலு பாக்ஸ்",
+  "said": "Gloves நாலு பாக்ஸ் சேர்த்திருக்கேன். இதுக்கான ரூல்ஸ் என்னன்னு பார்க்கிறேன்.Gloves நாலு பாக்ஸ் சேர்த்திருக்கேன். இதுக்கான ரூல்ஸ் என்னன்னு பார்க்கிறேன்.",
+  "tools": [
+   [
+    1.27,
+    "find_item",
+    {
+     "query": "gloves"
+    }
+   ],
+   [
+    2.09,
+    "set_line",
+    {
+     "quantity": 4,
+     "item_code": "GLV-M",
+     "unit": "box"
+    }
+   ],
+   [
+    6.59,
+    "get_checklist",
+    {
+     "item_code": "GLV-M"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 7.47,
+  "session_s": 15.84
+ },
+ {
+  "case": "H4",
+  "kind": "correction",
+  "condition": "warehouse-5dB",
+  "request_id": "REQ-0557",
+  "pass": true,
+  "item_hits": 1,
+  "items_expected": 1,
+  "extra_lines": [],
+  "lines": {
+   "GLV-M": {
+    "qty": 4,
+    "unit": "pack",
+    "problems": []
+   }
+  },
+  "first_audio_s": 2.83,
+  "first_tool_s": 1.15,
+  "final_line_s": 1.8,
+  "asked_about_unit": null,
+  "heard": "Syringe 5 ml நாலு பேக்ஸ் வெயிட் அதுக்கு பதிலா கிளவுஸ் நாலு பாக்ஸ்.",
+  "said": "Examination gloves மீடியம் 4 பாக்ஸ் சேர்த்திருக்கேன்.",
+  "tools": [
+   [
+    1.15,
+    "find_item",
+    {
+     "query": "gloves"
+    }
+   ],
+   [
+    1.8,
+    "set_line",
+    {
+     "quantity": 4,
+     "item_code": "GLV-M",
+     "unit": "box"
+    }
+   ]
+  ],
+  "errors": [],
+  "agent_audio_s": 3.08,
+  "session_s": 10.73
+ }
+]

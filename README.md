@@ -4,6 +4,8 @@ Voice-based stock requests for public clinics. Built for **Build with Google Gem
 
 - **Live app:** https://stockbridge-938768536921.asia-south1.run.app (`/phc` pharmacist, `/warehouse` clerk, `/receipt` pickup slip)
 - **Demo video (1:34):** [`demo/stockbridge-demo.mp4`](demo/stockbridge-demo.mp4), with a transcript in [`demo/stockbridge-demo-transcript.txt`](demo/stockbridge-demo-transcript.txt). Gemini Live's replies are real audio. The pharmacist's voice is synthesized and played into the mic.
+- **Noisy Tanglish demo (1:01):** [`demo/stockbridge-noisy-tanglish-demo.mp4`](demo/stockbridge-noisy-tanglish-demo.mp4). A live session with clinic waiting-room noise mixed into the mic at 5 dB: "Paracetamol நாற்பது strips… இல்ல இல்ல, அம்பது strips" ends up as 50 strips, then slot, Tamil read-back, confirm.
+- **Measured robustness, latency and unit cost:** [`eval/RESULTS.md`](eval/RESULTS.md). 80 live Gemini sessions, summary below.
 
 A Tamil-speaking pharmacist at a primary health centre speaks a stock request while counting. Gemini Live drafts the indent, catches unit mistakes ("12 pieces… correction, 12 packs"), reads it back, and saves it only after she confirms. The district warehouse clerk sees it arrive on a live queue, records what is ready for the pickup slot, and the clinic's route board shows **8 ready / 4 outstanding**. Both sides now know what is ready before anyone travels.
 
@@ -21,6 +23,22 @@ cd frontend && npm install && npm run dev        # http://localhost:5173
 Without Gemini credentials the pharmacist screen runs a **replay**: a recorded, synthetic Tamil + English session that drives the same tool calls through the same backend. You can force replay with `?demo=1`. To use live voice, copy `.env.example` to `.env`, export the variables, and restart.
 
 Tests: `cd backend && uv run pytest` covers the confirm gate, correction re-read, idempotent confirm, partial acknowledgement, stock limits, and an end-to-end replay over the WebSocket.
+
+## Measured: noisy Tanglish, latency, unit cost
+
+`eval/` plays 20 spoken turns (Tamil, Tanglish, mid-sentence corrections, unit traps, English) in real time into the backend's `/ws/live` → Gemini Live, under four conditions: clean, PHC waiting-room noise at 10 and 5 dB, and warehouse noise at 5 dB. It then scores the saved draft.
+
+| | Result |
+|---|---|
+| All sessions | **74/80 right** (57/64 before the fixes the test led to) |
+| Mid-sentence corrections ("நாற்பது… இல்ல இல்ல, அம்பது") | **32/32** |
+| Tanglish | **20/20** |
+| Held-out cases written after the fix | **16/16** |
+| End of speech → draft final on screen | **2.1 s median, 3.0 s p95** |
+| End of speech → Gemini starts replying | 3.0 s median, 4.8 s p95 |
+| Cost of one voice request vs one manual repeat trip | **₹2–4 vs ₹1,878** (trip and pricing figures are estimates; Gemini usage is measured) |
+
+Remaining failures: "ஆறு" (six) heard as "அரை" (half), where Gemini asks again and saves nothing; and in loud noise, the second item of a long English sentence is dropped, which Gemini's say-back makes audible. Voices are Cloud TTS and the noise is synthetic. See [`eval/RESULTS.md`](eval/RESULTS.md) for the method and every failure.
 
 ## How it works
 
@@ -75,7 +93,7 @@ Verified on 6 Dec 2026 against project `build-for-gemini`:
 | Gemini Enterprise search over the uploaded SOP docs, with links | The SOP documents themselves (authored for this prototype, marked synthetic, not official TNMSC/GoTN documents) |
 | Confirm/version gate, unit check, Medical Officer approval gate, partial acknowledgement, event trail, live updates between roles, Gemini daily brief, WhatsApp share links, audit export | Replay mode's conversation (scripted, labelled "Replay" in the UI) |
 | | Indent ceilings and the Medical Officer (Dr. N. Selvi) |
-| | Latency figures in the deck are design targets, not measurements |
+| | Test voices in `eval/` (Cloud TTS) and the clinic/warehouse noise (synthesized); latency and accuracy in `eval/RESULTS.md` are measured on these |
 
 Evidence cited in the deck: NHSRC supply chain assessment (pp. 45–46), median annual requisition fill of 79.15% in sampled Cuddalore facilities, FY 2022–23; and Dinakaran, 24 Jun 2026, reporting shortages at Tirupattur PHCs.
 
@@ -84,3 +102,4 @@ Evidence cited in the deck: NHSRC supply chain assessment (pp. 45–46), median 
 - `backend/app/`: `domain.py` (rules), `live.py` (Gemini Live bridge + replay), `enterprise.py` (Gemini Enterprise search + local fallback), `main.py` (API), `db.py` (schema + synthetic seed)
 - `frontend/src/`: `PhcPage.tsx`, `WarehousePage.tsx`, `ReceiptPage.tsx`, `shared.tsx` (route board, history, rules card), `audio.ts` (mic + playback)
 - `enterprise_docs/`: synthetic SOPs for the Enterprise data store
+- `eval/`: voice robustness, latency and cost evaluation (`make_clips.py`, `run_eval.py`, `cost_model.py`, `report.py`, `RESULTS.md`, audio `samples/`)
